@@ -1,0 +1,22 @@
+.deck { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #fffdf7; border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,.12); overflow: hidden; font-family: system-ui, sans-serif; color: #1d1d1f; }
+.slide { position: absolute; inset: 0; padding: 4% 6%; display: none; flex-direction: column; gap: 3%; }
+.slide.active { display: flex; }
+.slide h1 { margin: 0; font-size: clamp(22px, 3.6vw, 48px); color: #2b4acb; }
+.slide .big { font-size: clamp(26px, 4.4vw, 60px); margin: 0; }
+.slide .eq { font-size: clamp(20px, 3vw, 40px); margin: 0 0 1em; }
+.slide .note { font-size: clamp(16px, 2vw, 26px); color: #555; margin: 0; }
+.slide .steps { font-size: clamp(18px, 2.6vw, 34px); line-height: 1.6; margin: 0; padding-left: 1.2em; }
+.slide .hl { background: #ffe58a; padding: 0 .2em; border-radius: 4px; }
+.slide .row { display: flex; gap: 5%; align-items: center; }
+.slide .col { flex: 1; }
+.slide .question { font-size: clamp(22px, 3.2vw, 42px); background: #eef2ff; border: 3px dashed #2b4acb; padding: .4em .8em; border-radius: 12px; align-self: flex-start; }
+.slide .answer { font-size: clamp(22px, 3.2vw, 42px); color: #138a36; }
+
+.grid100 { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; width: min(32vw, 300px); aspect-ratio: 1; }
+.grid100 i { background: #e4e4e4; border-radius: 2px; }
+.grid100 i.on { background: #ff9f1c; }
+
+/* step-by-step reveal */
+[data-step] { opacity: 0; transform: translateY(12px); transition: opacity .4s, transform .4s; }
+[data-step].shown { opacity: 1; transform: none; }

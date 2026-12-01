@@ -1,0 +1,183 @@
+2026-12-01T06:15:57.290Z tutor-browser on http://localhost:5173 model=google/gemini-2.5-flash-lite reasoning={"enabled":false}
+2026-12-01T06:16:54.240Z [dg-token] ok 780ms
+2026-12-01T06:16:57.225Z [tts] rest chars=14 ms=890
+2026-12-01T06:16:57.672Z [tts] rest chars=33 ms=1331
+2026-12-01T06:16:57.874Z [tts] rest chars=27 ms=1535
+2026-12-01T06:16:57.887Z [tts] rest chars=39 ms=1550
+2026-12-01T06:16:57.942Z [tts] rest chars=30 ms=711
+2026-12-01T06:16:58.567Z [tts] rest chars=41 ms=892
+2026-12-01T06:16:59.133Z [tts] rest chars=63 ms=1244
+2026-12-01T06:16:59.188Z [tts] rest chars=54 ms=1244
+2026-12-01T06:16:59.800Z [tts] rest chars=104 ms=1923
+2026-12-01T06:16:59.882Z [tts] rest chars=77 ms=1309
+2026-12-01T06:17:00.326Z [tts] rest chars=6 ms=442
+2026-12-01T06:17:00.627Z [tts] rest chars=68 ms=1491
+2026-12-01T06:17:00.718Z [tts] rest chars=73 ms=1525
+2026-12-01T06:17:00.769Z [tts] rest chars=39 ms=966
+2026-12-01T06:17:01.330Z [tts] rest chars=38 ms=1001
+2026-12-01T06:17:01.679Z [tts] rest chars=42 ms=1049
+2026-12-01T06:17:02.128Z [tts] rest chars=63 ms=1357
+2026-12-01T06:17:02.433Z [tts] rest chars=59 ms=1099
+2026-12-01T06:17:02.750Z [tts] rest chars=101 ms=2028
+2026-12-01T06:17:03.793Z [tts] rest chars=107 ms=2111
+2026-12-01T06:17:04.026Z [tts] rest chars=75 ms=1590
+2026-12-01T06:17:04.274Z [tts] rest chars=101 ms=2143
+2026-12-01T06:17:04.528Z [tts] rest chars=8 ms=495
+2026-12-01T06:17:04.902Z [tts] rest chars=43 ms=1107
+2026-12-01T06:17:05.566Z [tts] rest chars=52 ms=1289
+2026-12-01T06:17:05.713Z [tts] rest chars=130 ms=2962
+2026-12-01T06:17:05.935Z [tts] rest chars=57 ms=1404
+2026-12-01T06:17:06.694Z [tts] rest chars=72 ms=1789
+2026-12-01T06:17:07.203Z [tts] rest chars=88 ms=1635
+2026-12-01T06:17:07.550Z [tts] rest chars=89 ms=1834
+2026-12-01T06:17:08.000Z [tts] rest chars=94 ms=2062
+2026-12-01T06:17:08.712Z [tts] rest chars=78 ms=2015
+2026-12-01T06:17:08.961Z [tts] rest chars=46 ms=1409
+2026-12-01T06:17:09.149Z [tts] rest chars=98 ms=1943
+2026-12-01T06:17:10.370Z [tts] rest chars=44 ms=1657
+2026-12-01T06:17:10.377Z [tts] rest chars=77 ms=2374
+2026-12-01T06:17:11.188Z [tts] rest chars=23 ms=809
+2026-12-01T06:17:11.541Z [tts] rest chars=61 ms=1168
+2026-12-01T06:17:12.128Z [tts] rest chars=35 ms=938
+2026-12-01T06:17:12.212Z [tts] rest chars=109 ms=3061
+2026-12-01T06:17:12.252Z [tts] rest chars=98 ms=3290
+2026-12-01T06:17:12.534Z [dg-token] ok 254ms
+2026-12-01T06:18:05.411Z [llm] model=google/gemini-2.5-flash-lite first_token_ms=937 total_ms=942 prompt_tokens=347 completion_tokens=30 cost=0.0000467 user="Wait, why do we multiply by 25?"
+2026-12-01T06:18:42.783Z [llm] model=google/gemini-2.5-flash-lite first_token_ms=748 total_ms=754 prompt_tokens=407 completion_tokens=19 cost=0.0000483 user="What's your favorite movie?"
+2026-12-01T06:22:14.460Z [dg-token] ok 1757ms
+2026-12-01T06:22:16.891Z [tts] rest chars=14 ms=1302
+2026-12-01T06:22:17.572Z [tts] rest chars=33 ms=1978
+2026-12-01T06:22:17.667Z [tts] rest chars=39 ms=2077
+2026-12-01T06:22:17.877Z [tts] rest chars=30 ms=982
+2026-12-01T06:22:17.931Z [tts] rest chars=27 ms=2340
+2026-12-01T06:22:19.190Z [tts] rest chars=41 ms=1616
+2026-12-01T06:22:20.233Z [tts] rest chars=63 ms=2351
+2026-12-01T06:22:20.757Z [tts] rest chars=54 ms=2818
+2026-12-01T06:22:21.265Z [tts] rest chars=104 ms=3595
+2026-12-01T06:22:22.078Z [tts] rest chars=77 ms=2883
+2026-12-01T06:22:22.706Z [tts] rest chars=6 ms=624
+2026-12-01T06:22:22.711Z [tts] rest chars=39 ms=1442
+2026-12-01T06:22:22.811Z [tts] rest chars=68 ms=2574
+2026-12-01T06:22:23.070Z [tts] rest chars=73 ms=2310
+2026-12-01T06:22:24.453Z [tts] rest chars=38 ms=1741
+2026-12-01T06:22:24.700Z [tts] rest chars=42 ms=1987
+2026-12-01T06:22:25.689Z [tts] rest chars=63 ms=2614
+2026-12-01T06:22:26.265Z [tts] rest chars=59 ms=1809
+2026-12-01T06:22:27.275Z [tts] rest chars=101 ms=4460
+2026-12-01T06:22:28.080Z [tts] rest chars=107 ms=3375
+2026-12-01T06:22:28.737Z [tts] rest chars=75 ms=2469
+2026-12-01T06:22:29.415Z [tts] rest chars=101 ms=3722
+2026-12-01T06:22:29.417Z [tts] rest chars=8 ms=678
+2026-12-01T06:22:29.884Z [tts] rest chars=43 ms=1799
+2026-12-01T06:22:31.194Z [tts] rest chars=52 ms=1776
+2026-12-01T06:22:31.464Z [tts] rest chars=57 ms=2045
+2026-12-01T06:22:32.733Z [tts] rest chars=72 ms=2843
+2026-12-01T06:22:33.764Z [tts] rest chars=130 ms=6484
+2026-12-01T06:22:33.813Z [tts] rest chars=88 ms=2614
+2026-12-01T06:22:34.585Z [tts] rest chars=89 ms=3119
+2026-12-01T06:22:35.973Z [tts] rest chars=94 ms=3237
+2026-12-01T06:22:36.781Z [tts] rest chars=98 ms=2963
+2026-12-01T06:22:36.831Z [tts] rest chars=46 ms=2243
+2026-12-01T06:22:37.157Z [tts] rest chars=78 ms=3390
+2026-12-01T06:22:38.965Z [tts] rest chars=77 ms=2988
+2026-12-01T06:22:39.426Z [tts] rest chars=44 ms=2643
+2026-12-01T06:22:40.673Z [tts] rest chars=98 ms=3841
+2026-12-01T06:22:40.748Z [tts] rest chars=23 ms=1320
+2026-12-01T06:22:40.966Z [tts] rest chars=61 ms=1999
+2026-12-01T06:22:41.209Z [tts] rest chars=109 ms=4048
+2026-12-01T06:22:41.959Z [tts] rest chars=35 ms=1282
+2026-12-01T06:22:42.278Z [dg-token] ok 297ms
+2026-12-01T06:23:27.435Z [llm] model=google/gemini-2.5-flash-lite first_token_ms=1085 total_ms=1098 prompt_tokens=347 completion_tokens=35 cost=0.0000487 user="Wait. Why do we multiply by 25?"
+2026-12-01T06:23:57.868Z [llm] model=google/gemini-2.5-flash-lite first_token_ms=683 total_ms=710 prompt_tokens=364 completion_tokens=33 cost=0.0000496 user="What's your favorite movie?"
+2026-12-01T06:27:38.909Z [dg-token] ok 700ms
+2026-12-01T06:27:40.636Z [tts] rest chars=14 ms=923
+2026-12-01T06:27:41.304Z [tts] rest chars=33 ms=1586
+2026-12-01T06:27:41.409Z [tts] rest chars=39 ms=1695
+2026-12-01T06:27:41.419Z [tts] rest chars=27 ms=1703
+2026-12-01T06:27:41.552Z [tts] rest chars=30 ms=910
+2026-12-01T06:27:42.959Z [tts] rest chars=41 ms=1650
+2026-12-01T06:27:43.317Z [tts] rest chars=54 ms=1764
+2026-12-01T06:27:43.386Z [tts] rest chars=63 ms=1965
+2026-12-01T06:27:44.816Z [tts] rest chars=104 ms=3403
+2026-12-01T06:27:44.931Z [tts] rest chars=77 ms=1966
+2026-12-01T06:27:45.259Z [tts] rest chars=68 ms=1937
+2026-12-01T06:27:45.451Z [tts] rest chars=73 ms=2062
+2026-12-01T06:27:45.491Z [tts] rest chars=6 ms=558
+2026-12-01T06:27:46.327Z [tts] rest chars=39 ms=1508
+2026-12-01T06:27:46.789Z [tts] rest chars=38 ms=1526
+2026-12-01T06:27:46.925Z [tts] rest chars=42 ms=1472
+2026-12-01T06:27:48.595Z [tts] rest chars=63 ms=2262
+2026-12-01T06:27:48.715Z [tts] rest chars=59 ms=1921
+2026-12-01T06:27:48.834Z [tts] rest chars=101 ms=3342
+2026-12-01T06:27:50.493Z [tts] rest chars=107 ms=3563
+2026-12-01T06:27:50.803Z [tts] rest chars=75 ms=2084
+2026-12-01T06:27:51.409Z [tts] rest chars=8 ms=603
+2026-12-01T06:27:52.077Z [tts] rest chars=43 ms=1582
+2026-12-01T06:27:52.204Z [tts] rest chars=101 ms=3604
+2026-12-01T06:27:53.078Z [tts] rest chars=52 ms=1665
+2026-12-01T06:27:53.636Z [tts] rest chars=130 ms=4800
+2026-12-01T06:27:53.980Z [tts] rest chars=57 ms=1902
+2026-12-01T06:27:54.709Z [tts] rest chars=72 ms=2500
+2026-12-01T06:27:55.530Z [tts] rest chars=88 ms=2446
+2026-12-01T06:27:56.656Z [tts] rest chars=89 ms=3017
+2026-12-01T06:27:57.474Z [tts] rest chars=78 ms=2759
+2026-12-01T06:27:57.639Z [tts] rest chars=94 ms=3655
+2026-12-01T06:27:58.499Z [tts] rest chars=98 ms=2968
+2026-12-01T06:27:58.529Z [tts] rest chars=46 ms=1868
+2026-12-01T06:27:59.585Z [tts] rest chars=44 ms=1943
+2026-12-01T06:28:00.303Z [tts] rest chars=77 ms=2827
+2026-12-01T06:28:01.421Z [tts] rest chars=23 ms=1113
+2026-12-01T06:28:01.435Z [tts] rest chars=61 ms=1848
+2026-12-01T06:28:02.266Z [tts] rest chars=109 ms=3731
+2026-12-01T06:28:02.287Z [tts] rest chars=98 ms=3784
+2026-12-01T06:28:02.695Z [tts] rest chars=35 ms=1271
+2026-12-01T06:28:02.944Z [dg-token] ok 229ms
+2026-12-01T06:28:45.196Z [llm] model=google/gemini-2.5-flash-lite first_token_ms=1033 total_ms=1038 prompt_tokens=345 completion_tokens=30 cost=0.0000465 user="Why do we multiply by 25?"
+2026-12-01T06:28:46.727Z [tts] rest chars=54 ms=1528
+2026-12-01T06:29:24.234Z [llm] model=google/gemini-2.5-flash-lite first_token_ms=698 total_ms=706 prompt_tokens=405 completion_tokens=19 cost=0.0000481 user="What's your favorite movie?"
+2026-12-01T06:32:14.810Z [dg-token] ok 692ms
+2026-12-01T06:32:16.665Z [tts] rest chars=14 ms=931
+2026-12-01T06:32:17.333Z [tts] rest chars=33 ms=1595
+2026-12-01T06:32:17.422Z [tts] rest chars=27 ms=1685
+2026-12-01T06:32:17.505Z [tts] rest chars=39 ms=1770
+2026-12-01T06:32:17.595Z [tts] rest chars=30 ms=924
+2026-12-01T06:32:18.960Z [tts] rest chars=41 ms=1622
+2026-12-01T06:32:19.375Z [tts] rest chars=63 ms=1869
+2026-12-01T06:32:19.693Z [tts] rest chars=54 ms=2096
+2026-12-01T06:32:20.657Z [tts] rest chars=104 ms=3234
+2026-12-01T06:32:21.009Z [tts] rest chars=68 ms=1632
+2026-12-01T06:32:21.320Z [tts] rest chars=77 ms=2358
+2026-12-01T06:32:21.542Z [tts] rest chars=73 ms=1846
+2026-12-01T06:32:21.545Z [tts] rest chars=6 ms=531
+2026-12-01T06:32:22.157Z [tts] rest chars=39 ms=1496
+2026-12-01T06:32:22.679Z [tts] rest chars=38 ms=1357
+2026-12-01T06:32:23.056Z [tts] rest chars=42 ms=1512
+2026-12-01T06:32:24.097Z [tts] rest chars=63 ms=1938
+2026-12-01T06:32:24.490Z [tts] rest chars=59 ms=1804
+2026-12-01T06:32:24.736Z [tts] rest chars=101 ms=3190
+2026-12-01T06:32:26.277Z [tts] rest chars=107 ms=3217
+2026-12-01T06:32:27.025Z [tts] rest chars=75 ms=2531
+2026-12-01T06:32:27.093Z [tts] rest chars=101 ms=2993
+2026-12-01T06:32:27.612Z [tts] rest chars=8 ms=585
+2026-12-01T06:32:27.844Z [tts] rest chars=43 ms=1564
+2026-12-01T06:32:28.881Z [tts] rest chars=130 ms=4141
+2026-12-01T06:32:28.971Z [tts] rest chars=52 ms=1876
+2026-12-01T06:32:29.593Z [tts] rest chars=57 ms=1979
+2026-12-01T06:32:30.436Z [tts] rest chars=72 ms=2588
+2026-12-01T06:32:31.500Z [tts] rest chars=88 ms=2615
+2026-12-01T06:32:31.712Z [tts] rest chars=89 ms=2739
+2026-12-01T06:32:32.971Z [tts] rest chars=94 ms=3375
+2026-12-01T06:32:33.372Z [tts] rest chars=46 ms=1657
+2026-12-01T06:32:33.545Z [tts] rest chars=78 ms=3104
+2026-12-01T06:32:34.561Z [tts] rest chars=98 ms=3060
+2026-12-01T06:32:35.473Z [tts] rest chars=44 ms=2098
+2026-12-01T06:32:35.632Z [tts] rest chars=77 ms=2658
+2026-12-01T06:32:36.722Z [tts] rest chars=98 ms=3175
+2026-12-01T06:32:36.792Z [tts] rest chars=23 ms=1159
+2026-12-01T06:32:37.437Z [tts] rest chars=61 ms=1962
+2026-12-01T06:32:37.980Z [tts] rest chars=35 ms=1256
+2026-12-01T06:32:38.306Z [tts] rest chars=109 ms=3739
+2026-12-01T06:32:38.729Z [dg-token] ok 409ms
+2026-12-01T06:33:21.989Z [llm] model=google/gemini-2.5-flash-lite first_token_ms=1393 total_ms=1395 prompt_tokens=347 completion_tokens=30 cost=0.0000467 user="Wait, why do we multiply by 25?"
+2026-12-01T06:33:24.558Z [tts] rest chars=54 ms=2541
+2026-12-01T06:33:59.745Z [llm] model=google/gemini-2.5-flash-lite first_token_ms=701 total_ms=717 prompt_tokens=407 completion_tokens=23 cost=0.0000499 user="What's your favorite movie?"

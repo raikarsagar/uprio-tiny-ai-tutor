@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tiny AI Tutor</title>
+  <link rel="stylesheet" href="/deck/deck.css">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <div id="start"><div class="box">
+    <h2>Tiny AI Tutor</h2>
+    <p>Uses your microphone and camera. Use laptop speakers, as a student would.</p>
+    <button id="startBtn">Start lesson</button>
+    <p id="status" aria-live="polite"></p>
+  </div></div>
+  <div id="app">
+    <main><div id="deck"></div><div id="caption" class="dim">Press Start.</div>
+      <div id="controls"><button id="pauseBtn" aria-pressed="false" disabled>Pause</button></div></main>
+    <aside>
+      <div class="card" id="camwrap"><video id="cam" autoplay muted playsinline></video><canvas id="overlay"></canvas></div>
+      <div class="card"><div id="badges"><span class="badge" id="b-state">state</span><span class="badge" id="b-nod">nod armed</span><span class="badge" id="b-hand">hand</span></div>
+        <canvas id="spark" width="260" height="60"></canvas><pre id="stats"></pre></div>
+      <div class="card"><pre id="log"></pre></div>
+      <div class="card" id="tests" hidden></div>
+    </aside>
+  </div>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

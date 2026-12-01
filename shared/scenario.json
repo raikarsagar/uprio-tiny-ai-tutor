@@ -1,0 +1,199 @@
+[
+ {
+  "id": "m1",
+  "desc": "slide 1 plays out silently",
+  "events": [
+   {
+    "advance_until": "checkin",
+    "slide": 0
+   },
+   {
+    "silence_ms": 6500
+   }
+  ],
+  "expect": [
+   "say:slide1 all 5 lines in order",
+   "say:I'll take that as a yes",
+   "show:1"
+  ]
+ },
+ {
+  "id": "m2",
+  "desc": "interrupt mid-sentence on slide 2",
+  "events": [
+   {
+    "advance_until_step": 2,
+    "slide": 1,
+    "mid_utterance": true
+   },
+   {
+    "interim": "wait why do we"
+   },
+   {
+    "transcript": "Wait, why do we multiply by 25?",
+    "final": true
+   }
+  ],
+  "expect": [
+   "stop_audio",
+   "llm_called",
+   "resume:slide2 step2 re-spoken"
+  ]
+ },
+ {
+  "id": "m3",
+  "desc": "say that again",
+  "events": [
+   {
+    "after": "m2 answer"
+   },
+   {
+    "transcript": "Sorry, say that again.",
+    "final": true
+   }
+  ],
+  "expect": [
+   "replay:lastSpoken == llm answer",
+   "no llm_called"
+  ]
+ },
+ {
+  "id": "m4",
+  "desc": "off-topic",
+  "events": [
+   {
+    "transcript": "What's your favourite movie?",
+    "final": true
+   }
+  ],
+  "expect": [
+   "llm_called",
+   "resume"
+  ]
+ },
+ {
+  "id": "m5",
+  "desc": "silent hand raise then go back",
+  "events": [
+   {
+    "mid_utterance": true
+   },
+   {
+    "gesture": "hand_raise"
+   },
+   {
+    "transcript": "Go back to the last slide.",
+    "final": true
+   }
+  ],
+  "expect": [
+   "stop_audio",
+   "say:Yes? Go ahead.",
+   "show:0 revealAll",
+   "say:recap slide1",
+   "say:slide1 checkin",
+   "state:AWAITING_YESNO",
+   "nod_armed"
+  ]
+ },
+ {
+  "id": "m6",
+  "desc": "nod to move on",
+  "events": [
+   {
+    "gesture": "nod"
+   }
+  ],
+  "expect": [
+   "show:1 with saved reveals",
+   "resume:slide2 saved cursor"
+  ]
+ },
+ {
+  "id": "m7",
+  "desc": "10s silence after question",
+  "events": [
+   {
+    "advance_until": "question",
+    "slide": 2
+   },
+   {
+    "silence_ms": 10500
+   },
+   {
+    "silence_ms": 8500
+   }
+  ],
+  "expect": [
+   "say:hint",
+   "say:onGiveUp",
+   "reveal:s3-answer"
+  ]
+ },
+ {
+  "id": "m8",
+  "desc": "trail off at the final check-in",
+  "events": [
+   {
+    "start_state": "AWAITING_YESNO",
+    "slide": 2,
+    "step": "checkin"
+   },
+   {
+    "silence_ms": 3000
+   },
+   {
+    "interim": "um wait"
+   },
+   {
+    "transcript": "Um, wait, I think...",
+    "final": true
+   },
+   {
+    "silence_ms": 2700
+   },
+   {
+    "silence_ms": 3000
+   }
+  ],
+  "expect": [
+   "no llm_called",
+   "no end",
+   "say:Take your time. What were you thinking?",
+   "state:LISTENING"
+  ]
+ },
+ {
+  "id": "n1",
+  "desc": "negative: tutor's own words echoed back do not barge in",
+  "events": [
+   {
+    "tutor_speaking": "What do we multiply four by to get one hundred? Twenty-five, because four times twenty-five is one hundred."
+   },
+   {
+    "interim": "four times 25 is one hundred",
+    "final": true
+   }
+  ],
+  "expect": [
+   "echo_dropped",
+   "no stop_audio"
+  ]
+ },
+ {
+  "id": "n2",
+  "desc": "negative: nod while not armed is ignored and counted",
+  "events": [
+   {
+    "state": "PRESENTING"
+   },
+   {
+    "gesture": "nod"
+   }
+  ],
+  "expect": [
+   "nod_unarmed+1",
+   "no state change"
+  ]
+ }
+]

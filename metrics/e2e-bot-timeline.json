@@ -1,0 +1,182 @@
+[
+ [
+  11.404097457998432,
+  "synthesised",
+  "8 utterances"
+ ],
+ [
+  15.40758933298639,
+  "lesson_started",
+  ""
+ ],
+ [
+  15.40793412498897,
+  "deck.show",
+  "slide 1"
+ ],
+ [
+  42.11986845798674,
+  "student_said",
+  "Yes."
+ ],
+ [
+  43.12409395800205,
+  "agent_log",
+  "turn {\"state\": \"AWAITING_YESNO\", \"text\": \"Yes.\", \"intent\": \"yes\"}"
+ ],
+ [
+  43.432404332997976,
+  "agent_log",
+  "latency yesno 1033 ms (median 1033)"
+ ],
+ [
+  44.111727499985136,
+  "deck.show",
+  "slide 2"
+ ],
+ [
+  55.165352124982746,
+  "agent_log",
+  "barge_in {\"state\": \"PRESENTING\", \"text\": \"Wait. Why do we\"}"
+ ],
+ [
+  55.979860332998214,
+  "student_said",
+  "Wait, why do we multiply by 25?"
+ ],
+ [
+  56.91034674999537,
+  "agent_log",
+  "turn {\"state\": \"LISTENING\", \"text\": \"Wait. Why do we multiply by 25?\", \"intent\": \"ask\"}"
+ ],
+ [
+  59.12375787500059,
+  "agent_log",
+  "latency ask 2929 ms (median 2929)"
+ ],
+ [
+  71.9798445829947,
+  "student_said",
+  "Sorry, say that again."
+ ],
+ [
+  72.82000337497448,
+  "agent_log",
+  "turn {\"state\": \"LISTENING\", \"text\": \"Sorry. Say that again.\", \"intent\": \"repeat\"}"
+ ],
+ [
+  73.1089636249817,
+  "agent_log",
+  "latency repeat 961 ms (median 1033)"
+ ],
+ [
+  101.1704829169903,
+  "student_said",
+  "What's your favourite movie?"
+ ],
+ [
+  101.65526241698535,
+  "agent_log",
+  "barge_in {\"state\": \"PRESENTING\", \"text\": \"What's your favorite movie?\"}"
+ ],
+ [
+  102.07797741697868,
+  "agent_log",
+  "turn {\"state\": \"LISTENING\", \"text\": \"What's your favorite movie?\", \"intent\": \"ask\"}"
+ ],
+ [
+  103.04782608299865,
+  "agent_log",
+  "latency ask 1700 ms (median 1700)"
+ ],
+ [
+  130.4703069999814,
+  "student_said",
+  "Go back to the last slide."
+ ],
+ [
+  131.32303099997807,
+  "agent_log",
+  "turn {\"state\": \"AWAITING_YESNO\", \"text\": \"Go back to the last slide.\", \"intent\": \"go_back\"}"
+ ],
+ [
+  131.32480804200168,
+  "deck.show",
+  "slide 1"
+ ],
+ [
+  131.6340804999927,
+  "agent_log",
+  "latency go_back 1089 ms (median 1089)"
+ ],
+ [
+  144.25116070799413,
+  "student_said",
+  "Yes."
+ ],
+ [
+  145.225384749996,
+  "agent_log",
+  "turn {\"state\": \"AWAITING_YESNO\", \"text\": \"Yes.\", \"intent\": \"yes\"}"
+ ],
+ [
+  145.52412133300095,
+  "agent_log",
+  "latency yesno 1025 ms (median 1089)"
+ ],
+ [
+  146.14533987498726,
+  "deck.show",
+  "slide 2"
+ ],
+ [
+  153.77966166698025,
+  "student_said",
+  "Yes, let's move on."
+ ],
+ [
+  154.63028562499676,
+  "agent_log",
+  "turn {\"state\": \"AWAITING_YESNO\", \"text\": \"Yes. Let's move on.\", \"intent\": \"next\"}"
+ ],
+ [
+  154.91787229198962,
+  "agent_log",
+  "latency yesno 1070 ms (median 1070)"
+ ],
+ [
+  155.62035429198295,
+  "deck.show",
+  "slide 3"
+ ],
+ [
+  193.69040083300206,
+  "student_said",
+  "Forty percent."
+ ],
+ [
+  194.58881950000068,
+  "agent_log",
+  "turn {\"state\": \"AWAITING_ANSWER\", \"text\": \"40%.\", \"intent\": \"answer_correct\"}"
+ ],
+ [
+  194.9405070419889,
+  "agent_log",
+  "latency answer 1141 ms (median 1089)"
+ ],
+ [
+  207.150312999991,
+  "student_said",
+  "No, that's all, thanks."
+ ],
+ [
+  208.11763824999798,
+  "agent_log",
+  "turn {\"state\": \"AWAITING_YESNO\", \"text\": \"No. That's all. Thanks.\", \"intent\": \"no\"}"
+ ],
+ [
+  208.4080896669766,
+  "agent_log",
+  "latency yesno 1061 ms (median 1070)"
+ ]
+]

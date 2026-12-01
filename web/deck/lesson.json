@@ -1,0 +1,172 @@
+{
+  "title": "Fractions to percentages",
+  "audience": "a 12-year-old student",
+  "slides": [
+    {
+      "id": "slide-1",
+      "context": "Percent means 'out of 100'. 'Per' means out of and 'cent' means 100 (like 100 cents in a dollar, a century is 100 years). A grid of 100 squares with 25 shaded shows 25 out of 100, which is 25/100, which is 25%. Everyday example: a phone battery at 80% means 80 out of 100.",
+      "recap": "Quick recap: percent means out of one hundred, so twenty-five out of one hundred is twenty-five percent.",
+      "steps": [
+        {
+          "type": "line",
+          "reveal": "s1-title",
+          "say": "Hi! Today we'll learn how to turn a fraction into a percentage."
+        },
+        {
+          "type": "line",
+          "reveal": "s1-def",
+          "say": "First, the word percent just means out of one hundred."
+        },
+        {
+          "type": "line",
+          "reveal": "s1-grid",
+          "say": "Here are one hundred little squares, and twenty-five of them are coloured in."
+        },
+        {
+          "type": "line",
+          "reveal": "s1-eq",
+          "say": "So twenty-five out of one hundred is written as twenty-five percent."
+        },
+        {
+          "type": "line",
+          "reveal": "s1-life",
+          "say": "You see this every day, like when your phone battery says eighty percent."
+        },
+        {
+          "type": "checkin",
+          "say": "Does that make sense? Shall we move on?",
+          "onYes": {
+            "say": "Great!",
+            "then": "next"
+          },
+          "onNo": {
+            "say": "Okay, tell me which part is confusing.",
+            "then": "listen"
+          },
+          "silenceMs": 8000,
+          "onSilence": {
+            "say": "I'll take that as a yes. Let's keep going!",
+            "then": "next"
+          }
+        }
+      ]
+    },
+    {
+      "id": "slide-2",
+      "context": "Trick 1: make the bottom number (denominator) 100. Example 3/4: multiply the bottom by 25 because 4 x 25 = 100. Whatever you do to the bottom you must do to the top, so 3 x 25 = 75. So 3/4 = 75/100 = 75%. This works when the bottom number divides evenly into 100: 2, 4, 5, 10, 20, 25, 50. Multiplying top and bottom by the same number does not change the value of the fraction.",
+      "recap": "Quick recap: make the bottom one hundred, do the same to the top, and the top number is your percent.",
+      "steps": [
+        {
+          "type": "line",
+          "reveal": "s2-title",
+          "say": "Now here's our first trick: make the bottom number one hundred."
+        },
+        {
+          "type": "line",
+          "reveal": "s2-example",
+          "say": "Let's try it with three quarters, which is three over four."
+        },
+        {
+          "type": "line",
+          "reveal": "s2-bottom",
+          "say": "What do we multiply four by to get one hundred? Twenty-five, because four times twenty-five is one hundred."
+        },
+        {
+          "type": "line",
+          "reveal": "s2-top",
+          "say": "Whatever we do to the bottom, we must also do to the top, so three times twenty-five is seventy-five."
+        },
+        {
+          "type": "line",
+          "reveal": "s2-result",
+          "say": "That gives us seventy-five over one hundred, which is seventy-five percent."
+        },
+        {
+          "type": "line",
+          "reveal": "s2-tip",
+          "say": "This trick works whenever the bottom number fits neatly into one hundred, like two, four, five, ten, twenty, twenty-five or fifty."
+        },
+        {
+          "type": "checkin",
+          "say": "Got it? Shall we move on to the next trick?",
+          "onYes": {
+            "say": "Awesome.",
+            "then": "next"
+          },
+          "onNo": {
+            "say": "No problem. What would you like me to explain again?",
+            "then": "listen"
+          },
+          "silenceMs": 10000,
+          "onSilence": {
+            "say": "You can nod or say yes. Let's carry on to the next trick.",
+            "then": "next"
+          }
+        }
+      ]
+    },
+    {
+      "id": "slide-3",
+      "context": "Trick 2, for when the bottom number can't easily become 100 (like 8): divide the top by the bottom, then multiply by 100. Example 3/8: 3 divided by 8 = 0.375, and 0.375 x 100 = 37.5%. Multiplying by 100 is the same as moving the decimal point two places to the right. Practice question: 2/5 as a percentage. Answer: 40%, because 5 x 20 = 100 and 2 x 20 = 40 (or 2 / 5 = 0.4 and 0.4 x 100 = 40).",
+      "recap": "Quick recap: divide the top by the bottom, then multiply by one hundred.",
+      "steps": [
+        {
+          "type": "line",
+          "reveal": "s3-title",
+          "say": "Sometimes the bottom number can't easily become one hundred, so here's trick number two."
+        },
+        {
+          "type": "line",
+          "reveal": "s3-example",
+          "say": "Take three eighths, which is three over eight. Eight doesn't fit neatly into one hundred."
+        },
+        {
+          "type": "line",
+          "reveal": "s3-divide",
+          "say": "Step one: divide the top by the bottom. Three divided by eight is zero point three seven five."
+        },
+        {
+          "type": "line",
+          "reveal": "s3-times",
+          "say": "Step two: multiply by one hundred. That gives thirty-seven point five percent."
+        },
+        {
+          "type": "line",
+          "reveal": "s3-shortcut",
+          "say": "A handy shortcut: multiplying by one hundred just moves the decimal point two places to the right."
+        },
+        {
+          "type": "question",
+          "reveal": "s3-question",
+          "say": "Your turn! What is two fifths as a percentage?",
+          "answer": 40,
+          "silenceMs": 10000,
+          "hint": "Here's a hint: five times twenty is one hundred. So what is two times twenty?",
+          "onCorrect": "Yes! Two fifths is forty percent. Brilliant!",
+          "onWrong": "Not quite. Five times twenty is one hundred, and two times twenty is forty, so it's forty percent.",
+          "onGiveUp": "That's okay! Five times twenty is one hundred, and two times twenty is forty, so two fifths is forty percent.",
+          "revealAfter": "s3-answer",
+          "accept": "\\b(40|forty)\\b",
+          "acceptFlags": "i"
+        },
+        {
+          "type": "checkin",
+          "say": "Great work today! Do you have any questions before we finish?",
+          "onYes": {
+            "say": "Sure, go ahead and ask.",
+            "then": "listen"
+          },
+          "onNo": {
+            "say": "Great job today. See you next time!",
+            "then": "end"
+          },
+          "silenceMs": 10000,
+          "onSilence": {
+            "say": "Great job today. See you next time!",
+            "then": "end"
+          }
+        }
+      ]
+    }
+  ]
+}

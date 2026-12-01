@@ -1,0 +1,50 @@
+[
+ {
+  "text": "Go back to the first slide.",
+  "expect": {
+   "to": 0
+  }
+ },
+ {
+  "text": "Can we go back to slide 1?",
+  "expect": {
+   "to": 0
+  }
+ },
+ {
+  "text": "take me to slide two",
+  "expect": {
+   "to": 1
+  }
+ },
+ {
+  "text": "go to slide 3",
+  "expect": {
+   "to": 2
+  }
+ },
+ {
+  "text": "back to the beginning please",
+  "expect": {
+   "to": 0
+  }
+ },
+ {
+  "text": "Let's go back to the last slide.",
+  "expect": {
+   "last": true
+  }
+ },
+ {
+  "text": "go back",
+  "expect": {
+   "previous": true
+  }
+ },
+ {
+  "text": "previous slide please",
+  "expect": {
+   "previous": true
+  }
+ }
+]

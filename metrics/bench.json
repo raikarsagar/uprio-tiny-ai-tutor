@@ -1,0 +1,41 @@
+{
+ "wall_ms": 1796098731379,
+ "n": 8,
+ "model": "google/gemini-2.5-flash-lite",
+ "llm_first_token": {
+  "n": 8,
+  "median_ms": 711,
+  "min_ms": 623,
+  "p90_ms": 813,
+  "max_ms": 813
+ },
+ "tts_rest_first_byte_short": {
+  "n": 8,
+  "median_ms": 782,
+  "min_ms": 757,
+  "p90_ms": 815,
+  "max_ms": 815
+ },
+ "tts_rest_first_byte_long": {
+  "n": 8,
+  "median_ms": 778,
+  "min_ms": 743,
+  "p90_ms": 1083,
+  "max_ms": 1083
+ },
+ "tts_ws_connect_ms": 695,
+ "tts_ws_first_audio_short": {
+  "n": 8,
+  "median_ms": 286,
+  "min_ms": 280,
+  "p90_ms": 299,
+  "max_ms": 299
+ },
+ "tts_ws_first_audio_long": {
+  "n": 8,
+  "median_ms": 287,
+  "min_ms": 282,
+  "p90_ms": 405,
+  "max_ms": 405
+ }
+}

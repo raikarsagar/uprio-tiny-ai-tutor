@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deck preview</title>
+  <link rel="stylesheet" href="deck.css">
+  <style>
+    body { margin: 0; padding: 24px; background: #f1f1f4; font-family: system-ui, sans-serif; }
+    #wrap { max-width: 1100px; margin: 0 auto; }
+    #caption { margin-top: 16px; padding: 12px 16px; background: #fff; border-radius: 10px; min-height: 1.5em; font-size: 18px; }
+    #caption small { color: #595959; display: block; margin-bottom: 4px; }
+    .hint { color: #595959; font-size: 14px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div id="wrap">
+    <div id="deck"></div>
+    <div id="caption"><small id="meta"></small><span id="say"></span></div>
+    <p class="hint">→ / Space: next line &nbsp; ← : previous line. This preview has no voice; it only checks the content and the reveal order.</p>
+  </div>
+  <script type="module">
+    import { Deck } from "./deck.js";
+    import { LESSON } from "./lesson.js";
+
+    const deck = new Deck(document.getElementById("deck"));
+    await deck.load();
+
+    // Flatten into (slide, step) pairs to step through.
+    const flat = LESSON.slides.flatMap((s, si) => s.steps.map((st, i) => ({ si, i, st })));
+    // the question's answer (revealAfter) shows from the step after the question
+    let pos = -1;
+
+    function render() {
+      const cur = flat[pos];
+      deck.show(cur.si);
+      // Replay reveals up to this point on the current slide
+      for (const f of flat.slice(0, pos + 1)) if (f.si === cur.si) { deck.reveal(f.st.reveal); if (f !== cur) deck.reveal(f.st.revealAfter); }
+      document.getElementById("meta").textContent =
+        `slide ${cur.si + 1} · step ${cur.i + 1}/${LESSON.slides[cur.si].steps.length} · ${cur.st.type}`;
+      document.getElementById("say").textContent = cur.st.say;
+    }
+
+    addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight" || e.key === " ") pos = Math.min(pos + 1, flat.length - 1);
+      else if (e.key === "ArrowLeft") pos = Math.max(pos - 1, 0);
+      else return;
+      e.preventDefault();
+      render();
+    });
+    pos = 0; render();
+  </script>
+</body>
+</html>

@@ -1,0 +1,444 @@
+{
+ "setup": "B",
+ "when": "2026-12-01T12:15:33",
+ "steps": [
+  {
+   "label": "yes at the slide 1 check-in",
+   "kind": "yesno",
+   "wait": {
+    "tutor_silent_ms": 3000
+   },
+   "say": "Yes.",
+   "say_start": 41513.17908297642,
+   "say_end": 42121.173291991,
+   "tutor_speaking_at_start": false,
+   "talked_over": false,
+   "response_ms": 1522
+  },
+  {
+   "label": "doubt, mid-sentence",
+   "kind": "ask",
+   "barge": true,
+   "wait": {
+    "reveal": "s2-bottom",
+    "delay_ms": 1200
+   },
+   "say": "Wait, why do we multiply by 25?",
+   "say_start": 53612.79433299205,
+   "say_end": 55980.02412499045,
+   "tutor_speaking_at_start": true,
+   "talked_over": false,
+   "response_ms": 3542,
+   "stop_ms": 1100
+  },
+  {
+   "label": "say that again",
+   "kind": "repeat",
+   "wait": {
+    "tutor_silent_ms": 1000
+   },
+   "say": "Sorry, say that again.",
+   "say_start": 70614.34270799509,
+   "say_end": 71979.99862500001,
+   "tutor_speaking_at_start": false,
+   "talked_over": false,
+   "response_ms": 1273
+  },
+  {
+   "label": "off-topic, mid-sentence",
+   "kind": "ask",
+   "barge": true,
+   "wait": {
+    "reveal": "s2-result",
+    "delay_ms": 1000
+   },
+   "say": "What's your favourite movie?",
+   "say_start": 99604.83412499889,
+   "say_end": 101170.63300000154,
+   "tutor_speaking_at_start": true,
+   "talked_over": false,
+   "response_ms": 2182,
+   "stop_ms": 1168
+  },
+  {
+   "label": "go back at the slide 2 check-in",
+   "kind": "go_back",
+   "wait": {
+    "tutor_silent_ms": 3000
+   },
+   "say": "Go back to the last slide.",
+   "say_start": 128903.33791699959,
+   "say_end": 130470.45566697489,
+   "tutor_speaking_at_start": false,
+   "talked_over": false,
+   "response_ms": 1312
+  },
+  {
+   "label": "yes after the recap",
+   "kind": "yesno",
+   "wait": {
+    "tutor_silent_ms": 3000
+   },
+   "say": "Yes.",
+   "say_start": 143642.64445798472,
+   "say_end": 144251.31570798112,
+   "tutor_speaking_at_start": false,
+   "talked_over": false,
+   "response_ms": 1481
+  },
+  {
+   "label": "move on at the slide 2 check-in",
+   "kind": "yesno",
+   "wait": {
+    "tutor_silent_ms": 3000
+   },
+   "say": "Yes, let's move on.",
+   "say_start": 152020.43083298486,
+   "say_end": 153779.73620800185,
+   "tutor_speaking_at_start": false,
+   "talked_over": false,
+   "response_ms": 1293
+  },
+  {
+   "label": "quiz answer",
+   "kind": "answer",
+   "wait": {
+    "tutor_silent_ms": 3000
+   },
+   "say": "Forty percent.",
+   "say_start": 192571.61954199546,
+   "say_end": 193690.4494999908,
+   "tutor_speaking_at_start": false,
+   "talked_over": false,
+   "response_ms": 1392
+  },
+  {
+   "label": "no at the final check-in",
+   "kind": "yesno",
+   "wait": {
+    "tutor_silent_ms": 3000
+   },
+   "say": "No, that's all, thanks.",
+   "say_start": 205550.07562498213,
+   "say_end": 207150.3616249829,
+   "tutor_speaking_at_start": false,
+   "talked_over": false,
+   "response_ms": 1573
+  }
+ ],
+ "gaps_ms": [
+  450,
+  389,
+  520,
+  290,
+  443,
+  508,
+  830,
+  679,
+  850,
+  850,
+  310,
+  801,
+  651,
+  581,
+  400,
+  730,
+  440,
+  400,
+  1930,
+  440,
+  450,
+  850,
+  529,
+  850,
+  380,
+  2370,
+  720,
+  630,
+  489,
+  449,
+  281,
+  710,
+  750,
+  560,
+  708,
+  551,
+  669,
+  369,
+  310,
+  560,
+  401,
+  330,
+  339,
+  500,
+  390,
+  370,
+  801,
+  501,
+  359,
+  750,
+  300,
+  370,
+  470,
+  511
+ ],
+ "tutor_segments": 64,
+ "segments": [
+  [
+   15953,
+   19463
+  ],
+  [
+   19913,
+   20343
+  ],
+  [
+   20733,
+   23363
+  ],
+  [
+   23883,
+   25533
+  ],
+  [
+   25823,
+   27543
+  ],
+  [
+   27985,
+   31594
+  ],
+  [
+   32102,
+   35673
+  ],
+  [
+   36503,
+   38492
+  ],
+  [
+   43643,
+   44073
+  ],
+  [
+   44752,
+   45813
+  ],
+  [
+   46663,
+   48323
+  ],
+  [
+   49173,
+   50603
+  ],
+  [
+   50913,
+   52022
+  ],
+  [
+   52823,
+   54713
+  ],
+  [
+   59523,
+   63753
+  ],
+  [
+   64403,
+   64922
+  ],
+  [
+   65503,
+   67202
+  ],
+  [
+   67602,
+   69603
+  ],
+  [
+   73253,
+   77613
+  ],
+  [
+   78343,
+   78823
+  ],
+  [
+   79263,
+   81003
+  ],
+  [
+   81403,
+   83253
+  ],
+  [
+   85183,
+   87773
+  ],
+  [
+   88213,
+   88863
+  ],
+  [
+   89313,
+   91663
+  ],
+  [
+   92513,
+   95263
+  ],
+  [
+   95792,
+   98072
+  ],
+  [
+   98922,
+   100773
+  ],
+  [
+   103353,
+   104693
+  ],
+  [
+   105073,
+   107893
+  ],
+  [
+   110263,
+   113993
+  ],
+  [
+   114713,
+   123103
+  ],
+  [
+   123733,
+   124063
+  ],
+  [
+   124552,
+   125903
+  ],
+  [
+   131783,
+   132444
+  ],
+  [
+   132892,
+   134453
+  ],
+  [
+   134734,
+   137613
+  ],
+  [
+   138323,
+   140612
+  ],
+  [
+   145732,
+   145963
+  ],
+  [
+   146713,
+   147033
+  ],
+  [
+   147593,
+   148982
+  ],
+  [
+   155073,
+   155543
+  ],
+  [
+   156252,
+   158843
+  ],
+  [
+   159394,
+   160703
+  ],
+  [
+   161373,
+   162493
+  ],
+  [
+   162862,
+   164193
+  ],
+  [
+   164503,
+   166593
+  ],
+  [
+   167153,
+   167822
+  ],
+  [
+   168223,
+   169743
+  ],
+  [
+   170073,
+   171343
+  ],
+  [
+   171682,
+   173343
+  ],
+  [
+   173843,
+   174693
+  ],
+  [
+   175082,
+   176763
+  ],
+  [
+   177133,
+   179193
+  ],
+  [
+   179993,
+   180882
+  ],
+  [
+   181383,
+   182784
+  ],
+  [
+   183143,
+   185663
+  ],
+  [
+   186413,
+   187263
+  ],
+  [
+   187563,
+   189523
+  ],
+  [
+   195083,
+   197573
+  ],
+  [
+   197943,
+   198533
+  ],
+  [
+   199003,
+   200033
+  ],
+  [
+   200544,
+   202533
+  ],
+  [
+   208723,
+   210913
+  ]
+ ]
+}

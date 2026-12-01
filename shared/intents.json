@@ -1,0 +1,33 @@
+{
+  "_doc": "Shared by JS and Python. Text is normalised first: lowercase, non [a-z0-9' ] chars -> space, collapse spaces. Evaluate in the order given in plan/00-overview.md section 4. filler_only is a single filler only; a longer all-filler utterance is handled by the trailing rule. At a yes/no check-in, a hesitation that trails off ('no, wait, I think') is a trailing turn, not a yes or no, unless the yes/no phrase is what ends it ('I think so').",
+  "filler_only": "^(um+|uh+|hmm+|erm+|ah+|wait|so|like|i think|well|you know)$",
+  "repeat": "\\b(say(ing)? (that|it) again|repeat( that)?|again please|pardon|what did you say|(didn'?t|did not) (get|catch|hear) (that|it)|come again)\\b",
+  "go_back": "\\b(go back|previous slide|preview slide|last slide|slide before|first slide|back to (the )?(start|beginning)|(go|take me|move|jump) (back )?to slide (one|two|three|[123])|back to slide (one|two|three|[123]))\\b",
+  "next": "\\b(next slide|move on|skip|go ahead|continue|carry on)\\b",
+  "yes": "\\b(yes|yeah|yep|yup|sure|ok|okay|go on|lets go|let's go|uh huh|of course|i'm ready|im ready|got it|makes sense|i think so)\\b",
+  "no": "\\b(no|nope|not yet|not really|i'm confused|im confused|don'?t understand)\\b",
+  "giveup": "\\b(i don'?t know|no idea|not sure)\\b",
+  "trailing_end": "\\b(um+|uh+|hmm+|erm+|ah+|wait|i think|so|and|but|because|like|well)$",
+  "trailing_raw": "(\\.\\.\\.|…)\\s*$",
+  "question_words": "^(why|what|how|huh|when|which|who)$",
+  "number": "\\b(\\d+(\\.\\d+)?|zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\\b",
+  "states": {
+    "next": [
+      "PRESENTING",
+      "LISTENING",
+      "AWAITING_YESNO"
+    ],
+    "yes": [
+      "AWAITING_YESNO"
+    ],
+    "no": [
+      "AWAITING_YESNO"
+    ],
+    "answer": [
+      "AWAITING_ANSWER"
+    ]
+  },
+  "slide_first": "\\b(first slide|slide (one|1)|(start|beginning))\\b",
+  "slide_number": "\\bslide (one|two|three|[123])\\b",
+  "slide_last": "\\blast slide\\b"
+}

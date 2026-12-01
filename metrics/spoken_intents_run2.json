@@ -1,0 +1,1382 @@
+[
+ {
+  "text": "Sorry, say that again.",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Sorry. Say that again.",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Sorry, say that again.",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Sorry. Say that again.",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "say it again",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Say it again.",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "say it again",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Say it again.",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Can you repeat that?",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Can you repeat that?",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Can you repeat that?",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Can you repeat that?",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "repeat",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Repeat.",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "repeat",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Repeat.",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Pardon?",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Harden?",
+  "expect": "repeat",
+  "got": "unknown",
+  "ok": false,
+  "same_words": false
+ },
+ {
+  "text": "Pardon?",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Pardon.",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "What did you say?",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "What did you say?",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "What did you say?",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "What did you say?",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "I didn't catch that",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "I didn't catch that",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "I didn't catch that",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "I didn't catch that",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Come again?",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Come again?",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Come again?",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Come again",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "again please",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Again, please",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "again please",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Again, please.",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Go back to the last slide.",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Go back to the last slide.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Go back to the last slide.",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Go back to the last slide.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "go back",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Go back.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "go back",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Go back",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "previous slide please",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Previous slide please.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "previous slide please",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Previous slide, please.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "take me back to the first slide",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Take me back to the first slide.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "take me back to the first slide",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Take me back to the first slide.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Go back to the last slide",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "Go back to the last slide.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Go back to the last slide",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "Go back to the last slide.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "next slide",
+  "state": "PRESENTING",
+  "voice": "aura-2-luna-en",
+  "heard": "Next slide.",
+  "expect": "next",
+  "got": "next",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "next slide",
+  "state": "PRESENTING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Next slide.",
+  "expect": "next",
+  "got": "next",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Let's move on.",
+  "state": "PRESENTING",
+  "voice": "aura-2-luna-en",
+  "heard": "Let's move on.",
+  "expect": "next",
+  "got": "next",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Let's move on.",
+  "state": "PRESENTING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Let's move on.",
+  "expect": "next",
+  "got": "next",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "skip this",
+  "state": "PRESENTING",
+  "voice": "aura-2-luna-en",
+  "heard": "Skip this.",
+  "expect": "next",
+  "got": "next",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "skip this",
+  "state": "PRESENTING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Skip this.",
+  "expect": "next",
+  "got": "next",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "carry on",
+  "state": "PRESENTING",
+  "voice": "aura-2-luna-en",
+  "heard": "Carry on.",
+  "expect": "next",
+  "got": "next",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "carry on",
+  "state": "PRESENTING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Carry on",
+  "expect": "next",
+  "got": "next",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Yes",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "Yes",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Yes",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "Yes",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "yeah",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "Yeah.",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "yeah",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "Yeah.",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Okay, got it.",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "Okay. Got it.",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Okay, got it.",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "Okay. Got it.",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "sure",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "Sure.",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "sure",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "Sure",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "makes sense",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "Makes sense",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "makes sense",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "Makes sense.",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "I think so",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "I think so.",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "I think so",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "I think so.",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "No",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "No.",
+  "expect": "no",
+  "got": "no",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "No",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "No",
+  "expect": "no",
+  "got": "no",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "No, not yet.",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "No. Not yet.",
+  "expect": "no",
+  "got": "no",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "No, not yet.",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "No, not yet.",
+  "expect": "no",
+  "got": "no",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "nope",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "Nope.",
+  "expect": "no",
+  "got": "no",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "nope",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "Nope.",
+  "expect": "no",
+  "got": "no",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "I'm confused",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "I'm confused.",
+  "expect": "no",
+  "got": "no",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "I'm confused",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "I'm confused.",
+  "expect": "no",
+  "got": "no",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "not really",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "Not really",
+  "expect": "no",
+  "got": "no",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "not really",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "Not really,",
+  "expect": "no",
+  "got": "no",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "40",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-luna-en",
+  "heard": "40",
+  "expect": "answer_correct",
+  "got": "answer_correct",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "40",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-apollo-en",
+  "heard": "40",
+  "expect": "answer_correct",
+  "got": "answer_correct",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Forty",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-luna-en",
+  "heard": "",
+  "expect": "answer_correct",
+  "got": "empty",
+  "ok": false,
+  "same_words": false
+ },
+ {
+  "text": "Forty",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-apollo-en",
+  "heard": "40.",
+  "expect": "answer_correct",
+  "got": "answer_correct",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "It's 40%.",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-luna-en",
+  "heard": "It's 40%.",
+  "expect": "answer_correct",
+  "got": "answer_correct",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "It's 40%.",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-apollo-en",
+  "heard": "It's 40%.",
+  "expect": "answer_correct",
+  "got": "answer_correct",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "I think it's forty percent",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-luna-en",
+  "heard": "I think it's 40%",
+  "expect": "answer_correct",
+  "got": "answer_correct",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "I think it's forty percent",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-apollo-en",
+  "heard": "I think it's 40%",
+  "expect": "answer_correct",
+  "got": "answer_correct",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "30",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-luna-en",
+  "heard": "30",
+  "expect": "answer_wrong",
+  "got": "answer_wrong",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "30",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-apollo-en",
+  "heard": "30.",
+  "expect": "answer_wrong",
+  "got": "answer_wrong",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "thirty five percent",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-luna-en",
+  "heard": "35%",
+  "expect": "answer_wrong",
+  "got": "answer_wrong",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "thirty five percent",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-apollo-en",
+  "heard": "35%.",
+  "expect": "answer_wrong",
+  "got": "answer_wrong",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "25",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-luna-en",
+  "heard": "25.",
+  "expect": "answer_wrong",
+  "got": "answer_wrong",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "25",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-apollo-en",
+  "heard": "25",
+  "expect": "answer_wrong",
+  "got": "answer_wrong",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "I don't know",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-luna-en",
+  "heard": "I don't know",
+  "expect": "answer_giveup",
+  "got": "answer_giveup",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "I don't know",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-apollo-en",
+  "heard": "I don't know",
+  "expect": "answer_giveup",
+  "got": "answer_giveup",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "no idea",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-luna-en",
+  "heard": "No idea",
+  "expect": "answer_giveup",
+  "got": "answer_giveup",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "no idea",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-apollo-en",
+  "heard": "No idea.",
+  "expect": "answer_giveup",
+  "got": "answer_giveup",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "not sure",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-luna-en",
+  "heard": "Not sure",
+  "expect": "answer_giveup",
+  "got": "answer_giveup",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "not sure",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-apollo-en",
+  "heard": "Not sure.",
+  "expect": "answer_giveup",
+  "got": "answer_giveup",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "what is a denominator",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-luna-en",
+  "heard": "What is a denominator?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "what is a denominator",
+  "state": "AWAITING_ANSWER",
+  "voice": "aura-2-apollo-en",
+  "heard": "What is a denominator?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "um",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "",
+  "expect": "filler_only",
+  "got": "empty",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "um",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "",
+  "expect": "filler_only",
+  "got": "empty",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "Umm...",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "",
+  "expect": "filler_only",
+  "got": "empty",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "Umm...",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Mom,",
+  "expect": "filler_only",
+  "got": "unknown",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "hmm",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "",
+  "expect": "filler_only",
+  "got": "empty",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "hmm",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Hill",
+  "expect": "filler_only",
+  "got": "unknown",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "uh",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "",
+  "expect": "filler_only",
+  "got": "empty",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "uh",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "I",
+  "expect": "filler_only",
+  "got": "unknown",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "umm, wait, I think...",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Wait, I think",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "umm, wait, I think...",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Wait I think",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "Um, wait, I think",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Wait. I think",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "Um, wait, I think",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Wait, I think",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "so I think maybe and",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "So I think maybe in",
+  "expect": "trailing",
+  "got": "ask",
+  "ok": false,
+  "same_words": false
+ },
+ {
+  "text": "so I think maybe and",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "So I think maybe and",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "but because",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "But because",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "but because",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "But because",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Um, wait, I think...",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "Wait. I think",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "Um, wait, I think...",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "Wait, I think",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "What's your favourite movie?",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "What's your favorite movie?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "What's your favourite movie?",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "What's your favorite movie?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "Wait, why do we multiply by 25?",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Wait. Why do we multiply by 25?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Wait, why do we multiply by 25?",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Wait, why do we multiply by 25?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "why",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "",
+  "expect": "ask",
+  "got": "empty",
+  "ok": false,
+  "same_words": false
+ },
+ {
+  "text": "why",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Why?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "how does that work",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "How does that work?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "how does that work",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "How does that work?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "what does percent mean",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "What does percent mean",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "what does percent mean",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "What does percent mean?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "can you explain the grid again",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Can you explain the grid again?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "can you explain the grid again",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Can you explain the grid again?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "what's your favourite movie",
+  "state": "PRESENTING",
+  "voice": "aura-2-luna-en",
+  "heard": "What's your favorite movie?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "what's your favourite movie",
+  "state": "PRESENTING",
+  "voice": "aura-2-apollo-en",
+  "heard": "What's your favorite movie?",
+  "expect": "ask",
+  "got": "ask",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "Go back to the first slide.",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Go back to the first slide.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Go back to the first slide.",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Go back to the first slide.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Can we go back to slide 1?",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Can we go back to slide one?",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "Can we go back to slide 1?",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Can we go back to slide one?",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "take me to slide two",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Take me to slide two",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "take me to slide two",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Take me to slide two.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "back to the beginning please",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Back to the beginning, please",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "back to the beginning please",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Back to the beginning please",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Let's go back to the last slide.",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Let's go back to the last slide.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Let's go back to the last slide.",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Let's go back to the last slide.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "No. Wait. I think",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "No wait I think",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "No. Wait. I think",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "No wait I think",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Wait. I think",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "Wait, I think",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Wait. I think",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "Wait. I think",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Yes, wait, um",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "Yes. Wait.",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "Yes, wait, um",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "Yes, wait.",
+  "expect": "trailing",
+  "got": "trailing",
+  "ok": true,
+  "same_words": false
+ },
+ {
+  "text": "Yeah, I think so",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "Yeah. I think so.",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Yeah, I think so",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "Yeah, I think so.",
+  "expect": "yes",
+  "got": "yes",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "No, I think that's it.",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-luna-en",
+  "heard": "No. I think that's it.",
+  "expect": "no",
+  "got": "no",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "No, I think that's it.",
+  "state": "AWAITING_YESNO",
+  "voice": "aura-2-apollo-en",
+  "heard": "No, I think that's it.",
+  "expect": "no",
+  "got": "no",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Preview slide please.",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Preview slide, please.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Preview slide please.",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Preview slide, please.",
+  "expect": "go_back",
+  "got": "go_back",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Sorry. Saying that again.",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "Sorry. Saying that again.",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "Sorry. Saying that again.",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "Sorry. Saying that again.",
+  "expect": "repeat",
+  "got": "repeat",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "You know,",
+  "state": "LISTENING",
+  "voice": "aura-2-luna-en",
+  "heard": "You know,",
+  "expect": "filler_only",
+  "got": "filler_only",
+  "ok": true,
+  "same_words": true
+ },
+ {
+  "text": "You know,",
+  "state": "LISTENING",
+  "voice": "aura-2-apollo-en",
+  "heard": "You know",
+  "expect": "filler_only",
+  "got": "filler_only",
+  "ok": true,
+  "same_words": true
+ }
+]

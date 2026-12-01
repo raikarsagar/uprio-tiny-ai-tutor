@@ -1,0 +1,46 @@
+  11.40s  synthesised    8 utterances
+  15.41s  lesson_started 
+  15.41s  deck.show      slide 1
+  42.12s  student_said   Yes.
+  43.12s  agent_log      turn {"state": "AWAITING_YESNO", "text": "Yes.", "intent": "yes"}
+  43.43s  agent_log      latency yesno 1033 ms (median 1033)
+  44.11s  deck.show      slide 2
+  55.17s  agent_log      barge_in {"state": "PRESENTING", "text": "Wait. Why do we"}
+  55.98s  student_said   Wait, why do we multiply by 25?
+  56.91s  agent_log      turn {"state": "LISTENING", "text": "Wait. Why do we multiply by 25?", "intent": "ask"}
+  59.12s  agent_log      latency ask 2929 ms (median 2929)
+  71.98s  student_said   Sorry, say that again.
+  72.82s  agent_log      turn {"state": "LISTENING", "text": "Sorry. Say that again.", "intent": "repeat"}
+  73.11s  agent_log      latency repeat 961 ms (median 1033)
+ 101.17s  student_said   What's your favourite movie?
+ 101.66s  agent_log      barge_in {"state": "PRESENTING", "text": "What's your favorite movie?"}
+ 102.08s  agent_log      turn {"state": "LISTENING", "text": "What's your favorite movie?", "intent": "ask"}
+ 103.05s  agent_log      latency ask 1700 ms (median 1700)
+ 130.47s  student_said   Go back to the last slide.
+ 131.32s  agent_log      turn {"state": "AWAITING_YESNO", "text": "Go back to the last slide.", "intent": "go_back"}
+ 131.32s  deck.show      slide 1
+ 131.63s  agent_log      latency go_back 1089 ms (median 1089)
+ 144.25s  student_said   Yes.
+ 145.23s  agent_log      turn {"state": "AWAITING_YESNO", "text": "Yes.", "intent": "yes"}
+ 145.52s  agent_log      latency yesno 1025 ms (median 1089)
+ 146.15s  deck.show      slide 2
+ 153.78s  student_said   Yes, let's move on.
+ 154.63s  agent_log      turn {"state": "AWAITING_YESNO", "text": "Yes. Let's move on.", "intent": "next"}
+ 154.92s  agent_log      latency yesno 1070 ms (median 1070)
+ 155.62s  deck.show      slide 3
+ 193.69s  student_said   Forty percent.
+ 194.59s  agent_log      turn {"state": "AWAITING_ANSWER", "text": "40%.", "intent": "answer_correct"}
+ 194.94s  agent_log      latency answer 1141 ms (median 1089)
+ 207.15s  student_said   No, that's all, thanks.
+ 208.12s  agent_log      turn {"state": "AWAITING_YESNO", "text": "No. That's all. Thanks.", "intent": "no"}
+ 208.41s  agent_log      latency yesno 1061 ms (median 1070)
+yes at the slide 1 check-in        response 1522 ms
+doubt, mid-sentence                response 3542 ms, tutor stopped 1100 ms after the student started
+say that again                     response 1273 ms
+off-topic, mid-sentence            response 2182 ms, tutor stopped 1168 ms after the student started
+go back at the slide 2 check-in    response 1312 ms
+yes after the recap                response 1481 ms
+move on at the slide 2 check-in    response 1293 ms
+quiz answer                        response 1392 ms
+no at the final check-in           response 1573 ms
+gaps between tutor lines: n=54, median 508 ms

@@ -1,0 +1,49 @@
+<!-- Three slides. Every element with data-step starts hidden; the tutor reveals it by id
+     in step with lesson.js. Keep ids in sync with lesson.js `reveal` fields. -->
+
+<section class="slide" id="slide-1">
+  <h1 data-step id="s1-title">What does <em>percent</em> mean?</h1>
+
+  <p class="big" data-step id="s1-def">
+    <span class="hl">per</span> <span class="hl">cent</span> = “out of 100”
+  </p>
+
+  <div class="row">
+    <div class="grid100" data-step id="s1-grid" aria-label="100 squares, 25 shaded"></div>
+    <div class="col">
+      <p class="eq" data-step id="s1-eq">25 out of 100 = <sup>25</sup>&frasl;<sub>100</sub> = <b>25%</b></p>
+      <p class="note" data-step id="s1-life">🔋 Phone battery 80% → 80 out of 100</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="slide-2">
+  <h1 data-step id="s2-title">Trick 1: make the bottom 100</h1>
+
+  <p class="big" data-step id="s2-example"><sup>3</sup>&frasl;<sub>4</sub> = <sup>?</sup>&frasl;<sub>100</sub></p>
+
+  <ol class="steps">
+    <li data-step id="s2-bottom">Bottom: 4 × <b>25</b> = 100</li>
+    <li data-step id="s2-top">Top too: 3 × <b>25</b> = 75</li>
+    <li data-step id="s2-result"><sup>3</sup>&frasl;<sub>4</sub> = <sup>75</sup>&frasl;<sub>100</sub> = <b>75%</b></li>
+  </ol>
+
+  <p class="note" data-step id="s2-tip">Works when the bottom fits into 100: 2, 4, 5, 10, 20, 25, 50</p>
+</section>
+
+<section class="slide" id="slide-3">
+  <h1 data-step id="s3-title">Trick 2: divide, then × 100</h1>
+
+  <p class="big" data-step id="s3-example"><sup>3</sup>&frasl;<sub>8</sub> = ?</p>
+
+  <ol class="steps">
+    <li data-step id="s3-divide">Divide top by bottom: 3 ÷ 8 = <b>0.375</b></li>
+    <li data-step id="s3-times">Multiply by 100: 0.375 × 100 = <b>37.5%</b></li>
+    <li data-step id="s3-shortcut">Shortcut: × 100 = move the point 2 places right</li>
+  </ol>
+
+  <div class="row">
+    <div class="question" data-step id="s3-question">Your turn: <sup>2</sup>&frasl;<sub>5</sub> = <b>?</b> %</div>
+    <div class="answer" data-step id="s3-answer"><sup>2</sup>&frasl;<sub>5</sub> = <sup>40</sup>&frasl;<sub>100</sub> = <b>40%</b> ✅</div>
+  </div>
+</section>

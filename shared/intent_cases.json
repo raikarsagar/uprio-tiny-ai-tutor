@@ -1,0 +1,369 @@
+[
+ {
+  "text": "Sorry, say that again.",
+  "state": "LISTENING",
+  "expect": "repeat"
+ },
+ {
+  "text": "say it again",
+  "state": "LISTENING",
+  "expect": "repeat"
+ },
+ {
+  "text": "Can you repeat that?",
+  "state": "LISTENING",
+  "expect": "repeat"
+ },
+ {
+  "text": "repeat",
+  "state": "LISTENING",
+  "expect": "repeat"
+ },
+ {
+  "text": "Pardon?",
+  "state": "LISTENING",
+  "expect": "repeat"
+ },
+ {
+  "text": "What did you say?",
+  "state": "LISTENING",
+  "expect": "repeat"
+ },
+ {
+  "text": "I didn't catch that",
+  "state": "LISTENING",
+  "expect": "repeat"
+ },
+ {
+  "text": "Come again?",
+  "state": "LISTENING",
+  "expect": "repeat"
+ },
+ {
+  "text": "again please",
+  "state": "LISTENING",
+  "expect": "repeat"
+ },
+ {
+  "text": "Go back to the last slide.",
+  "state": "LISTENING",
+  "expect": "go_back"
+ },
+ {
+  "text": "go back",
+  "state": "LISTENING",
+  "expect": "go_back"
+ },
+ {
+  "text": "previous slide please",
+  "state": "LISTENING",
+  "expect": "go_back"
+ },
+ {
+  "text": "take me back to the first slide",
+  "state": "LISTENING",
+  "expect": "go_back"
+ },
+ {
+  "text": "Go back to the last slide",
+  "state": "AWAITING_YESNO",
+  "expect": "go_back"
+ },
+ {
+  "text": "next slide",
+  "state": "PRESENTING",
+  "expect": "next"
+ },
+ {
+  "text": "Let's move on.",
+  "state": "PRESENTING",
+  "expect": "next"
+ },
+ {
+  "text": "skip this",
+  "state": "PRESENTING",
+  "expect": "next"
+ },
+ {
+  "text": "carry on",
+  "state": "PRESENTING",
+  "expect": "next"
+ },
+ {
+  "text": "Yes",
+  "state": "AWAITING_YESNO",
+  "expect": "yes"
+ },
+ {
+  "text": "yeah",
+  "state": "AWAITING_YESNO",
+  "expect": "yes"
+ },
+ {
+  "text": "Okay, got it.",
+  "state": "AWAITING_YESNO",
+  "expect": "yes"
+ },
+ {
+  "text": "sure",
+  "state": "AWAITING_YESNO",
+  "expect": "yes"
+ },
+ {
+  "text": "makes sense",
+  "state": "AWAITING_YESNO",
+  "expect": "yes"
+ },
+ {
+  "text": "I think so",
+  "state": "AWAITING_YESNO",
+  "expect": "yes"
+ },
+ {
+  "text": "No",
+  "state": "AWAITING_YESNO",
+  "expect": "no"
+ },
+ {
+  "text": "No, not yet.",
+  "state": "AWAITING_YESNO",
+  "expect": "no"
+ },
+ {
+  "text": "nope",
+  "state": "AWAITING_YESNO",
+  "expect": "no"
+ },
+ {
+  "text": "I'm confused",
+  "state": "AWAITING_YESNO",
+  "expect": "no"
+ },
+ {
+  "text": "not really",
+  "state": "AWAITING_YESNO",
+  "expect": "no"
+ },
+ {
+  "text": "40",
+  "state": "AWAITING_ANSWER",
+  "expect": "answer_correct",
+  "accept": "\\b(40|forty)\\b",
+  "acceptFlags": "i"
+ },
+ {
+  "text": "Forty",
+  "state": "AWAITING_ANSWER",
+  "expect": "answer_correct",
+  "accept": "\\b(40|forty)\\b",
+  "acceptFlags": "i"
+ },
+ {
+  "text": "It's 40%.",
+  "state": "AWAITING_ANSWER",
+  "expect": "answer_correct",
+  "accept": "\\b(40|forty)\\b",
+  "acceptFlags": "i"
+ },
+ {
+  "text": "I think it's forty percent",
+  "state": "AWAITING_ANSWER",
+  "expect": "answer_correct",
+  "accept": "\\b(40|forty)\\b",
+  "acceptFlags": "i"
+ },
+ {
+  "text": "30",
+  "state": "AWAITING_ANSWER",
+  "expect": "answer_wrong",
+  "accept": "\\b(40|forty)\\b",
+  "acceptFlags": "i"
+ },
+ {
+  "text": "thirty five percent",
+  "state": "AWAITING_ANSWER",
+  "expect": "answer_wrong",
+  "accept": "\\b(40|forty)\\b",
+  "acceptFlags": "i"
+ },
+ {
+  "text": "25",
+  "state": "AWAITING_ANSWER",
+  "expect": "answer_wrong",
+  "accept": "\\b(40|forty)\\b",
+  "acceptFlags": "i"
+ },
+ {
+  "text": "I don't know",
+  "state": "AWAITING_ANSWER",
+  "expect": "answer_giveup",
+  "accept": "\\b(40|forty)\\b",
+  "acceptFlags": "i"
+ },
+ {
+  "text": "no idea",
+  "state": "AWAITING_ANSWER",
+  "expect": "answer_giveup",
+  "accept": "\\b(40|forty)\\b",
+  "acceptFlags": "i"
+ },
+ {
+  "text": "not sure",
+  "state": "AWAITING_ANSWER",
+  "expect": "answer_giveup",
+  "accept": "\\b(40|forty)\\b",
+  "acceptFlags": "i"
+ },
+ {
+  "text": "what is a denominator",
+  "state": "AWAITING_ANSWER",
+  "expect": "ask",
+  "accept": "\\b(40|forty)\\b",
+  "acceptFlags": "i"
+ },
+ {
+  "text": "um",
+  "state": "LISTENING",
+  "expect": "filler_only"
+ },
+ {
+  "text": "Umm...",
+  "state": "LISTENING",
+  "expect": "filler_only"
+ },
+ {
+  "text": "hmm",
+  "state": "LISTENING",
+  "expect": "filler_only"
+ },
+ {
+  "text": "uh",
+  "state": "LISTENING",
+  "expect": "filler_only"
+ },
+ {
+  "text": "umm, wait, I think...",
+  "state": "LISTENING",
+  "expect": "trailing"
+ },
+ {
+  "text": "Um, wait, I think",
+  "state": "LISTENING",
+  "expect": "trailing"
+ },
+ {
+  "text": "so I think maybe and",
+  "state": "LISTENING",
+  "expect": "trailing"
+ },
+ {
+  "text": "but because",
+  "state": "LISTENING",
+  "expect": "trailing"
+ },
+ {
+  "text": "Um, wait, I think...",
+  "state": "AWAITING_YESNO",
+  "expect": "trailing"
+ },
+ {
+  "text": "What's your favourite movie?",
+  "state": "LISTENING",
+  "expect": "ask"
+ },
+ {
+  "text": "Wait, why do we multiply by 25?",
+  "state": "LISTENING",
+  "expect": "ask"
+ },
+ {
+  "text": "why",
+  "state": "LISTENING",
+  "expect": "ask"
+ },
+ {
+  "text": "how does that work",
+  "state": "LISTENING",
+  "expect": "ask"
+ },
+ {
+  "text": "what does percent mean",
+  "state": "LISTENING",
+  "expect": "ask"
+ },
+ {
+  "text": "can you explain the grid again",
+  "state": "LISTENING",
+  "expect": "ask"
+ },
+ {
+  "text": "what's your favourite movie",
+  "state": "PRESENTING",
+  "expect": "ask"
+ },
+ {
+  "text": "Go back to the first slide.",
+  "state": "LISTENING",
+  "expect": "go_back"
+ },
+ {
+  "text": "Can we go back to slide 1?",
+  "state": "LISTENING",
+  "expect": "go_back"
+ },
+ {
+  "text": "take me to slide two",
+  "state": "LISTENING",
+  "expect": "go_back"
+ },
+ {
+  "text": "back to the beginning please",
+  "state": "LISTENING",
+  "expect": "go_back"
+ },
+ {
+  "text": "Let's go back to the last slide.",
+  "state": "LISTENING",
+  "expect": "go_back"
+ },
+ {
+  "text": "No. Wait. I think",
+  "state": "AWAITING_YESNO",
+  "expect": "trailing"
+ },
+ {
+  "text": "Wait. I think",
+  "state": "AWAITING_YESNO",
+  "expect": "trailing"
+ },
+ {
+  "text": "Yes, wait, um",
+  "state": "AWAITING_YESNO",
+  "expect": "trailing"
+ },
+ {
+  "text": "Yeah, I think so",
+  "state": "AWAITING_YESNO",
+  "expect": "yes"
+ },
+ {
+  "text": "No, I think that's it.",
+  "state": "AWAITING_YESNO",
+  "expect": "no"
+ },
+ {
+  "text": "Preview slide please.",
+  "state": "LISTENING",
+  "expect": "go_back"
+ },
+ {
+  "text": "Sorry. Saying that again.",
+  "state": "LISTENING",
+  "expect": "repeat"
+ },
+ {
+  "text": "You know,",
+  "state": "LISTENING",
+  "expect": "filler_only"
+ }
+]

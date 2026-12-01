@@ -1,0 +1,21 @@
+   9.0s synthesised 8 utterances
+  37.5s lesson started
+  63.0s said "Yes."
+  75.6s said "Wait, why do we multiply by 25?"
+  88.6s said "Sorry, say that again."
+ 114.1s said "What's your favourite movie?"
+ 143.7s said "Go back to the last slide."
+ 158.5s said "Yes."
+ 167.1s said "Yes, let's move on."
+ 206.1s said "Forty percent."
+ 219.1s said "No, that's all, thanks."
+ 230.2s yes at the slide 1 check-in        response 887 ms
+ 230.2s doubt, mid-sentence                response 2890 ms, tutor stopped 1213 ms after the student started
+ 230.2s say that again                     response 995 ms
+ 230.2s off-topic, mid-sentence            tutor was still talking when the student finished
+ 230.2s go back at the slide 2 check-in    response 2039 ms
+ 230.2s yes after the recap                response 821 ms
+ 230.2s move on at the slide 2 check-in    response 788 ms
+ 230.2s quiz answer                        response 647 ms
+ 230.2s no at the final check-in           response 1053 ms
+ 230.2s gaps between tutor lines: n=51, median 441 ms

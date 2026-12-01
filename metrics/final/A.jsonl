@@ -1,0 +1,137 @@
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100268107, "event": "session_start", "t": 37375}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100273166, "event": "vision_stats", "t": 42434, "fps": 10, "ms": 40, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100273800, "event": "vision_fps_change", "t": 43068, "fps": 8, "avg_ms": 39, "dir": "down"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100278108, "event": "vision_stats", "t": 47375, "fps": 7, "ms": 41, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100283108, "event": "vision_stats", "t": 52376, "fps": 8, "ms": 41, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100283108, "usage": "session", "stt_seconds": 17, "tts_chars": 2526}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100288108, "event": "vision_stats", "t": 57376, "fps": 8, "ms": 41, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100290286, "event": "nod_armed", "t": 59554, "state": "AWAITING_YESNO"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100290832, "event": "nod_fired", "t": 60099, "onset_to_detect_ms": 1141}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100290833, "event": "nod_window", "t": 60101, "state": "AWAITING_YESNO", "fired": true, "resolved_by": "nod"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100290864, "turn": 1, "kind": "yesno", "transcript": "[nod]", "t_speech_end": 60099.19999998808, "speech_end_src": "gesture", "t_turn_committed": 60100.09999999404, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 60100.90000000596, "t_playback_start": 60131.09999999404, "latency_ms": 32}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100293108, "event": "vision_stats", "t": 62375, "fps": 8, "ms": 42, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100298129, "event": "vision_stats", "t": 67397, "fps": 8, "ms": 41, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100298129, "usage": "session", "stt_seconds": 32, "tts_chars": 2526}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100303144, "event": "vision_stats", "t": 72411, "fps": 8, "ms": 40, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100308109, "event": "vision_stats", "t": 77376, "fps": 8, "ms": 40, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100313113, "event": "vision_stats", "t": 82381, "fps": 8, "ms": 44, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100313113, "usage": "session", "stt_seconds": 47, "tts_chars": 2526}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100315791, "event": "hand_fired", "t": 85059, "onset_to_detect_ms": 541}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100315791, "event": "hand_raise", "t": 85059, "state": "PRESENTING"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100315823, "turn": 2, "kind": "hand", "transcript": "[hand]", "t_speech_end": 85058.40000000596, "speech_end_src": "gesture", "t_turn_committed": 85059.19999998808, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 85059.40000000596, "t_playback_start": 85089.5, "latency_ms": 31}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100318143, "event": "vision_stats", "t": 87410, "fps": 8, "ms": 42, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100321214, "event": "turn", "t": 90482, "state": "LISTENING", "text": "Yeah. Why are we multiplying by 25 here?", "intent": "ask"}
+{"usage": "llm", "wall_ms": 1796100322284, "model": "google/gemini-2.5-flash-lite", "first_token_ms": 1045, "total_ms": 1061, "prompt_tokens": 349, "completion_tokens": 30, "total_tokens": 379, "cost": 4.69e-05, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 4.69e-05, "upstream_inference_prompt_cost": 3.49e-05, "upstream_inference_completions_cost": 1.2e-05}, "completion_tokens_details": {"reasoning_tokens": 0, "image_tokens": 0, "audio_tokens": 0}}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100322662, "turn": 3, "kind": "ask", "transcript": "Yeah. Why are we multiplying by 25 here?", "t_speech_end": 89850.60299999404, "speech_end_src": "dg_last_word_end", "t_turn_committed": 90481.79999998212, "t_llm_first_token": 91537.40000000596, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "commit": "dg_speech_final", "t_vad_end": 89769, "t_tts_first_audio": 91881.19999998808, "t_playback_start": 91911.29999998212, "latency_ms": 2061}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100323121, "event": "vision_stats", "t": 92389, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100328108, "event": "vision_stats", "t": 97376, "fps": 8, "ms": 42, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100328109, "usage": "session", "stt_seconds": 62, "tts_chars": 2657}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100332388, "event": "resume", "t": 101656, "state": "LISTENING", "slide": 1, "step": 4}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100333108, "event": "vision_stats", "t": 102375, "fps": 7, "ms": 42, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100334422, "event": "barge_in", "t": 103690, "state": "PRESENTING", "text": "Yeah. We can."}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100336042, "event": "turn", "t": 105310, "state": "LISTENING", "text": "Okay. Yeah. We can we can", "intent": "ask"}
+{"usage": "llm", "wall_ms": 1796100336718, "model": "google/gemini-2.5-flash-lite", "first_token_ms": 635, "total_ms": 671, "prompt_tokens": 388, "completion_tokens": 33, "total_tokens": 421, "cost": 5.2e-05, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 5.2e-05, "upstream_inference_prompt_cost": 3.88e-05, "upstream_inference_completions_cost": 1.32e-05}, "completion_tokens_details": {"reasoning_tokens": 0, "image_tokens": 0, "audio_tokens": 0}}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100337113, "turn": 4, "kind": "ask", "transcript": "Okay. Yeah. We can we can", "t_speech_end": 103700.58999999403, "speech_end_src": "dg_last_word_end", "t_turn_committed": 105310.29999998212, "t_llm_first_token": 105955.59999999404, "barge_in": true, "echo_dropped": 0, "llm_timeout": false, "commit": "dg_soft", "t_vad_end": 104089, "t_tts_first_audio": 106349, "t_playback_start": 106379.09999999404, "latency_ms": 2679}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100338108, "event": "vision_stats", "t": 107376, "fps": 8, "ms": 42, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100343108, "event": "vision_stats", "t": 112375, "fps": 7, "ms": 42, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100343108, "usage": "session", "stt_seconds": 77, "tts_chars": 2794}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100346846, "event": "resume", "t": 116113, "state": "LISTENING", "slide": 1, "step": 4}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100348109, "event": "vision_stats", "t": 117376, "fps": 8, "ms": 42, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100353108, "event": "vision_stats", "t": 122376, "fps": 8, "ms": 41, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100358151, "event": "vision_stats", "t": 127418, "fps": 8, "ms": 42, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100358151, "usage": "session", "stt_seconds": 92, "tts_chars": 2794}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100363108, "event": "vision_stats", "t": 132375, "fps": 8, "ms": 42, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100363717, "event": "nod_armed", "t": 132984, "state": "AWAITING_YESNO"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100368109, "event": "vision_stats", "t": 137376, "fps": 8, "ms": 42, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100373115, "event": "vision_stats", "t": 142382, "fps": 8, "ms": 45, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100373116, "usage": "session", "stt_seconds": 107, "tts_chars": 2794}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100373719, "event": "nod_window", "t": 142986, "state": "AWAITING_YESNO", "fired": false, "resolved_by": "silence"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100378114, "event": "vision_stats", "t": 147382, "fps": 8, "ms": 40, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100383108, "event": "vision_stats", "t": 152376, "fps": 8, "ms": 41, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100388108, "event": "vision_stats", "t": 157376, "fps": 8, "ms": 40, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100388109, "usage": "session", "stt_seconds": 122, "tts_chars": 2794}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100390168, "event": "hand_fired", "t": 159435, "onset_to_detect_ms": 269}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100390169, "event": "hand_raise", "t": 159436, "state": "PRESENTING"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100390200, "turn": 5, "kind": "hand", "transcript": "[hand]", "t_speech_end": 159434.90000000596, "speech_end_src": "gesture", "t_turn_committed": 159435.90000000596, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 159436, "t_playback_start": 159466.19999998808, "latency_ms": 31}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100393108, "event": "vision_stats", "t": 162375, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100394208, "event": "turn", "t": 163475, "state": "LISTENING", "text": "Yeah. What's what's your favorite movie?", "intent": "ask"}
+{"usage": "llm", "wall_ms": 1796100395192, "model": "google/gemini-2.5-flash-lite", "first_token_ms": 931, "total_ms": 982, "prompt_tokens": 453, "completion_tokens": 32, "total_tokens": 485, "cost": 5.81e-05, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 5.81e-05, "upstream_inference_prompt_cost": 4.53e-05, "upstream_inference_completions_cost": 1.28e-05}, "completion_tokens_details": {"reasoning_tokens": 0, "image_tokens": 0, "audio_tokens": 0}}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100395531, "turn": 6, "kind": "ask", "transcript": "Yeah. What's what's your favorite movie?", "t_speech_end": 162590.58999999403, "speech_end_src": "dg_last_word_end", "t_turn_committed": 163475.59999999404, "t_llm_first_token": 164409, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "commit": "dg_speech_final", "t_vad_end": 162569.09999999404, "t_tts_first_audio": 164767.40000000596, "t_playback_start": 164797.5, "latency_ms": 2207}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100398109, "event": "vision_stats", "t": 167376, "fps": 7, "ms": 41, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100403108, "event": "vision_stats", "t": 172375, "fps": 8, "ms": 41, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100403108, "usage": "session", "stt_seconds": 137, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100405949, "event": "resume", "t": 175216, "state": "LISTENING", "slide": 2, "step": 2}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100408148, "event": "vision_stats", "t": 177416, "fps": 8, "ms": 41, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100413109, "event": "vision_stats", "t": 182376, "fps": 8, "ms": 40, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100418115, "event": "vision_stats", "t": 187382, "fps": 7, "ms": 41, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100418115, "usage": "session", "stt_seconds": 152, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100423108, "event": "vision_stats", "t": 192375, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100428115, "event": "vision_stats", "t": 197382, "fps": 8, "ms": 42, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100433108, "event": "vision_stats", "t": 202375, "fps": 7, "ms": 41, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100433109, "usage": "session", "stt_seconds": 167, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100435162, "event": "turn", "t": 204429, "state": "AWAITING_ANSWER", "text": "Yeah. That will be 40%.", "intent": "answer_correct"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100435163, "event": "answer", "t": 204430, "state": "AWAITING_ANSWER", "kind": "correct", "by": "voice"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100435194, "turn": 7, "kind": "answer", "transcript": "Yeah. That will be 40%.", "t_speech_end": 203470.59999999404, "speech_end_src": "dg_last_word_end", "t_turn_committed": 204429.40000000596, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "commit": "dg_speech_final", "t_vad_end": 203579.09999999404, "t_tts_first_audio": 204429.90000000596, "t_playback_start": 204460.29999998212, "latency_ms": 990}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100438109, "event": "vision_stats", "t": 207376, "fps": 8, "ms": 42, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100441762, "event": "hand_fired", "t": 211029, "onset_to_detect_ms": 534}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100441763, "event": "hand_raise", "t": 211030, "state": "PRESENTING"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100441795, "turn": 8, "kind": "hand", "transcript": "[hand]", "t_speech_end": 211029.19999998808, "speech_end_src": "gesture", "t_turn_committed": 211030.19999998808, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 211030.19999998808, "t_playback_start": 211060.40000000596, "latency_ms": 31}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100443108, "event": "vision_stats", "t": 212375, "fps": 8, "ms": 41, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100446039, "event": "turn", "t": 215306, "state": "LISTENING", "text": "Can you go back to the last slide and explain me once again?", "intent": "go_back"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100446099, "turn": 9, "kind": "go_back", "transcript": "Can you go back to the last slide and explain me once again?", "t_speech_end": 214490.60999999402, "speech_end_src": "dg_last_word_end", "t_turn_committed": 215305.90000000596, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "commit": "dg_speech_final", "t_vad_end": 214569.09999999404, "t_tts_first_audio": 215306.09999999404, "t_playback_start": 215336.59999999404, "latency_ms": 846}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100448109, "event": "vision_stats", "t": 217376, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100448110, "usage": "session", "stt_seconds": 182, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100453108, "event": "vision_stats", "t": 222375, "fps": 7, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100455281, "event": "nod_armed", "t": 224547, "state": "AWAITING_YESNO"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100457492, "event": "turn", "t": 226759, "state": "AWAITING_YESNO", "text": "Yeah. Sounds good.", "intent": "yes"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100457493, "event": "nod_window", "t": 226760, "state": "AWAITING_YESNO", "fired": false, "resolved_by": "voice"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100457543, "turn": 10, "kind": "yesno", "transcript": "Yeah. Sounds good.", "t_speech_end": 226050.58999999403, "speech_end_src": "dg_last_word_end", "t_turn_committed": 226759.19999998808, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "commit": "dg_speech_final", "t_vad_end": 225913.29999998212, "t_tts_first_audio": 226759.59999999404, "t_playback_start": 226789.69999998808, "latency_ms": 739}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100458109, "event": "vision_stats", "t": 227376, "fps": 8, "ms": 41, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100461642, "event": "nod_armed", "t": 230909, "state": "AWAITING_YESNO"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100463115, "event": "vision_stats", "t": 232382, "fps": 7, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100463115, "usage": "session", "stt_seconds": 197, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100464411, "event": "turn", "t": 233678, "state": "AWAITING_YESNO", "text": "No. I think that's it. We're good.", "intent": "no"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100464412, "event": "nod_window", "t": 233678, "state": "AWAITING_YESNO", "fired": false, "resolved_by": "voice"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100464443, "turn": 11, "kind": "yesno", "transcript": "No. I think that's it. We're good.", "t_speech_end": 233040.59999999404, "speech_end_src": "dg_last_word_end", "t_turn_committed": 233678, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "commit": "dg_speech_final", "t_vad_end": 232830.40000000596, "t_tts_first_audio": 233678.40000000596, "t_playback_start": 233708.69999998808, "latency_ms": 668}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100466753, "event": "lesson_end", "t": 236020, "state": "ENDED"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100468109, "event": "vision_stats", "t": 237376, "fps": 7, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100473109, "event": "vision_stats", "t": 242376, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100478109, "event": "vision_stats", "t": 247376, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100478110, "usage": "session", "stt_seconds": 212, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100483108, "event": "vision_stats", "t": 252375, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100488110, "event": "vision_stats", "t": 257376, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100493109, "event": "vision_stats", "t": 262375, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100493109, "usage": "session", "stt_seconds": 227, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100498557, "event": "vision_stats", "t": 267824, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100503553, "event": "vision_stats", "t": 272823, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100508550, "event": "vision_stats", "t": 277823, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100508550, "usage": "session", "stt_seconds": 243, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100513547, "event": "vision_stats", "t": 282824, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100518545, "event": "vision_stats", "t": 287823, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100523544, "event": "vision_stats", "t": 292824, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100523545, "usage": "session", "stt_seconds": 258, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100528543, "event": "vision_stats", "t": 297824, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100533543, "event": "vision_stats", "t": 302824, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100538542, "event": "vision_stats", "t": 307824, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100538543, "usage": "session", "stt_seconds": 273, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100543541, "event": "vision_stats", "t": 312823, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100548541, "event": "vision_stats", "t": 317823, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100553541, "event": "vision_stats", "t": 322824, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100553541, "usage": "session", "stt_seconds": 288, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100558540, "event": "vision_stats", "t": 327823, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100563542, "event": "vision_stats", "t": 332824, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100568541, "event": "vision_stats", "t": 337823, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100568541, "usage": "session", "stt_seconds": 303, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100573540, "event": "vision_stats", "t": 342823, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100578542, "event": "vision_stats", "t": 347824, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100583541, "event": "vision_stats", "t": 352824, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100583541, "usage": "session", "stt_seconds": 318, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100588540, "event": "vision_stats", "t": 357823, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100593541, "event": "vision_stats", "t": 362824, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100598541, "event": "vision_stats", "t": 367824, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100598541, "usage": "session", "stt_seconds": 333, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100603540, "event": "vision_stats", "t": 372823, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100608540, "event": "vision_stats", "t": 377823, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100613541, "event": "vision_stats", "t": 382824, "fps": 8, "ms": 43, "delegate": "GPU"}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100613542, "usage": "session", "stt_seconds": 348, "tts_chars": 2932}
+{"setup": "A", "loopback": false, "lite": false, "wall_ms": 1796100618542, "event": "vision_stats", "t": 387824, "fps": 8, "ms": 43, "delegate": "GPU"}

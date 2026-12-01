@@ -1,0 +1,81 @@
+{
+ "_doc": "One scripted student for both setups (tutor-browser/test/e2e_student.mjs for A, tutor-livekit/tests/e2e_bot.py for B). Triggers: reveal + delay_ms (speak mid-sentence), or tutor_silent_ms (the tutor has spoken since the last utterance and is now waiting). All utterances are synthesised before the lesson starts. Check-in triggers wait 3 s of tutor silence: the pause after an answer is about 2.1 s (1.5 s plus clip padding) and must not be mistaken for a check-in.",
+ "steps": [
+  {
+   "label": "yes at the slide 1 check-in",
+   "kind": "yesno",
+   "wait": {
+    "tutor_silent_ms": 3000
+   },
+   "say": "Yes."
+  },
+  {
+   "label": "doubt, mid-sentence",
+   "kind": "ask",
+   "barge": true,
+   "wait": {
+    "reveal": "s2-bottom",
+    "delay_ms": 1200
+   },
+   "say": "Wait, why do we multiply by 25?"
+  },
+  {
+   "label": "say that again",
+   "kind": "repeat",
+   "wait": {
+    "tutor_silent_ms": 1000
+   },
+   "say": "Sorry, say that again."
+  },
+  {
+   "label": "off-topic, mid-sentence",
+   "kind": "ask",
+   "barge": true,
+   "wait": {
+    "reveal": "s2-result",
+    "delay_ms": 1000
+   },
+   "say": "What's your favourite movie?"
+  },
+  {
+   "label": "go back at the slide 2 check-in",
+   "kind": "go_back",
+   "wait": {
+    "tutor_silent_ms": 3000
+   },
+   "say": "Go back to the last slide."
+  },
+  {
+   "label": "yes after the recap",
+   "kind": "yesno",
+   "wait": {
+    "tutor_silent_ms": 3000
+   },
+   "say": "Yes."
+  },
+  {
+   "label": "move on at the slide 2 check-in",
+   "kind": "yesno",
+   "wait": {
+    "tutor_silent_ms": 3000
+   },
+   "say": "Yes, let's move on."
+  },
+  {
+   "label": "quiz answer",
+   "kind": "answer",
+   "wait": {
+    "tutor_silent_ms": 3000
+   },
+   "say": "Forty percent."
+  },
+  {
+   "label": "no at the final check-in",
+   "kind": "yesno",
+   "wait": {
+    "tutor_silent_ms": 3000
+   },
+   "say": "No, that's all, thanks."
+  }
+ ]
+}

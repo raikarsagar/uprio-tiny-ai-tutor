@@ -1,0 +1,148 @@
+{"setup": "C", "lite": false, "wall_ms": 1796100971281, "event": "session_start"}
+{"setup": "C", "lite": false, "wall_ms": 1796100971889, "event": "vision_stats", "fps": 0, "ms": 0, "frames_seen": 6, "frames_processed": 1, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796100976975, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 81, "frames_processed": 39, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796100982099, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 158, "frames_processed": 78, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796100987136, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 234, "frames_processed": 116, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796100992201, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 310, "frames_processed": 154, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796100995446, "event": "nod_armed", "state": "AWAITING_YESNO"}
+{"setup": "C", "lite": false, "wall_ms": 1796100995521, "event": "nod_fired", "onset_to_detect_ms": 536}
+{"setup": "C", "lite": false, "wall_ms": 1796100995521, "event": "nod_window", "state": "AWAITING_YESNO", "fired": true, "resolved_by": "nod"}
+{"setup": "C", "lite": false, "wall_ms": 1796100995827, "turn": 1, "kind": "yesno", "transcript": "[nod]", "t_speech_end": 195246956.87145802, "speech_end_src": "gesture", "t_turn_committed": 195246979.768458, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195247285.54062498, "t_playback_start": 195247285.54062498, "latency_ms": 329}
+{"setup": "C", "lite": false, "wall_ms": 1796100997260, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 386, "frames_processed": 192, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796100997516, "event": "nod_unarmed", "onset_to_detect_ms": 1338}
+{"setup": "C", "lite": false, "wall_ms": 1796100997516, "event": "nod_unarmed", "state": "PRESENTING", "count": 1}
+{"setup": "C", "lite": false, "wall_ms": 1796101002288, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 462, "frames_processed": 230, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101007367, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 538, "frames_processed": 268, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101012436, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 614, "frames_processed": 306, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101017504, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 690, "frames_processed": 344, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101017992, "event": "hand_fired", "onset_to_detect_ms": 346}
+{"setup": "C", "lite": false, "wall_ms": 1796101017992, "event": "hand_raise", "state": "PRESENTING"}
+{"setup": "C", "lite": false, "wall_ms": 1796101018284, "turn": 2, "kind": "hand", "transcript": "[hand]", "t_speech_end": 195269429.249458, "speech_end_src": "gesture", "t_turn_committed": 195269451.15054098, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195269742.59495798, "t_playback_start": 195269742.59495798, "latency_ms": 313}
+{"setup": "C", "lite": false, "wall_ms": 1796101022508, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 765, "frames_processed": 382, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101023869, "event": "turn", "state": "LISTENING", "text": "We go to... Go back to the first slide? I just wanted a recap.", "intent": "go_back"}
+{"setup": "C", "lite": false, "wall_ms": 1796101024157, "turn": 3, "kind": "go_back", "transcript": "We go to... Go back to the first slide? I just wanted a recap.", "t_speech_end": 195274716.50262174, "speech_end_src": "livekit_user_state", "t_turn_committed": 195275327.777291, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195275615.514625, "t_playback_start": 195275615.514625, "latency_ms": 899}
+{"setup": "C", "lite": false, "wall_ms": 1796101027604, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 841, "frames_processed": 420, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101032698, "event": "vision_stats", "fps": 8, "ms": 24, "frames_seen": 917, "frames_processed": 458, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101033208, "event": "nod_armed", "state": "AWAITING_YESNO"}
+{"setup": "C", "lite": false, "wall_ms": 1796101035685, "event": "turn", "state": "AWAITING_YESNO", "text": "Yeah. That that sounds good.", "intent": "yes"}
+{"setup": "C", "lite": false, "wall_ms": 1796101035686, "event": "nod_window", "state": "AWAITING_YESNO", "fired": false, "resolved_by": "voice"}
+{"setup": "C", "lite": false, "wall_ms": 1796101035980, "turn": 4, "kind": "yesno", "transcript": "Yeah. That that sounds good.", "t_speech_end": 195286416.15340257, "speech_end_src": "livekit_user_state", "t_turn_committed": 195287144.550958, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195287438.318041, "t_playback_start": 195287438.318041, "latency_ms": 1022}
+{"setup": "C", "lite": false, "wall_ms": 1796101037748, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 993, "frames_processed": 496, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101042791, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 1069, "frames_processed": 534, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101047854, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 1145, "frames_processed": 572, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101051353, "event": "hand_fired", "onset_to_detect_ms": 670}
+{"setup": "C", "lite": false, "wall_ms": 1796101051353, "event": "hand_raise", "state": "PRESENTING"}
+{"setup": "C", "lite": false, "wall_ms": 1796101052518, "turn": 5, "kind": "hand", "transcript": "[hand]", "t_speech_end": 195302782.079, "speech_end_src": "gesture", "t_turn_committed": 195302812.031208, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195303976.68812498, "t_playback_start": 195303976.68812498, "latency_ms": 1195}
+{"setup": "C", "lite": false, "wall_ms": 1796101052962, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 1222, "frames_processed": 612, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101057448, "event": "turn", "state": "LISTENING", "text": "Why are we multiplying by 25 here?", "intent": "ask"}
+{"setup": "C", "lite": false, "wall_ms": 1796101058001, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 1297, "frames_processed": 650, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101058395, "usage": "llm", "prompt_tokens": 338, "completion_tokens": 32, "total_tokens": 370, "cost": 4.66e-05, "is_byok": false}
+{"setup": "C", "lite": false, "wall_ms": 1796101058691, "turn": 6, "kind": "ask", "transcript": "Why are we multiplying by 25 here?", "t_speech_end": 195308266.4211652, "speech_end_src": "livekit_user_state", "t_turn_committed": 195308907.22516602, "t_llm_first_token": 195309826.426166, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195310149.213208, "t_playback_start": 195310149.213208, "latency_ms": 1883}
+{"setup": "C", "lite": false, "wall_ms": 1796101063040, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 1373, "frames_processed": 688, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101068049, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 1448, "frames_processed": 726, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101069612, "event": "resume", "state": "LISTENING", "slide": 1, "step": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101073110, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 1524, "frames_processed": 764, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101078181, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 1600, "frames_processed": 802, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101083086, "event": "nod_armed", "state": "AWAITING_YESNO"}
+{"setup": "C", "lite": false, "wall_ms": 1796101083197, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 1675, "frames_processed": 840, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101085429, "event": "turn", "state": "AWAITING_YESNO", "text": "Okay.", "intent": "yes"}
+{"setup": "C", "lite": false, "wall_ms": 1796101085429, "event": "nod_window", "state": "AWAITING_YESNO", "fired": false, "resolved_by": "voice"}
+{"setup": "C", "lite": false, "wall_ms": 1796101085730, "turn": 7, "kind": "yesno", "transcript": "Okay.", "t_speech_end": 195336016.17330298, "speech_end_src": "livekit_user_state", "t_turn_committed": 195336887.64037502, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195337188.04854098, "t_playback_start": 195337188.04854098, "latency_ms": 1172}
+{"setup": "C", "lite": false, "wall_ms": 1796101088260, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 1751, "frames_processed": 878, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101093331, "event": "vision_stats", "fps": 8, "ms": 24, "frames_seen": 1827, "frames_processed": 916, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101098386, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 1903, "frames_processed": 954, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101103420, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 1979, "frames_processed": 992, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101108425, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 2053, "frames_processed": 1030, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101113469, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 2129, "frames_processed": 1069, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101114472, "event": "barge_in", "state": "PRESENTING", "text": "I have a doubt."}
+{"setup": "C", "lite": false, "wall_ms": 1796101118481, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 2204, "frames_processed": 1107, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101119249, "event": "turn", "state": "LISTENING", "text": "I have a doubt.", "intent": "ask"}
+{"setup": "C", "lite": false, "wall_ms": 1796101120224, "usage": "llm", "prompt_tokens": 416, "completion_tokens": 16, "total_tokens": 432, "cost": 4.8e-05, "is_byok": false}
+{"setup": "C", "lite": false, "wall_ms": 1796101121570, "event": "barge_in", "state": "ANSWERING", "text": "two by five."}
+{"setup": "C", "lite": false, "wall_ms": 1796101121571, "event": "llm_cancelled", "state": "ANSWERING"}
+{"setup": "C", "lite": false, "wall_ms": 1796101121997, "event": "turn", "state": "LISTENING", "text": "I mean, I want to know what is the percentage if it is two by five.", "intent": "ask"}
+{"setup": "C", "lite": false, "wall_ms": 1796101122714, "usage": "llm", "prompt_tokens": 429, "completion_tokens": 31, "total_tokens": 460, "cost": 5.53e-05, "is_byok": false}
+{"setup": "C", "lite": false, "wall_ms": 1796101123018, "turn": 9, "kind": "ask", "transcript": "I mean, I want to know what is the percentage if it is two by five.", "t_speech_end": 195372616.34549388, "speech_end_src": "livekit_user_state", "t_turn_committed": 195373456.102416, "t_llm_first_token": 195374127.932166, "barge_in": true, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195374476.02375, "t_playback_start": 195374476.02375, "latency_ms": 1860}
+{"setup": "C", "lite": false, "wall_ms": 1796101123559, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 2280, "frames_processed": 1145, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101128639, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 2356, "frames_processed": 1183, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101132602, "event": "resume", "state": "LISTENING", "slide": 2, "step": 4}
+{"setup": "C", "lite": false, "wall_ms": 1796101133710, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 2432, "frames_processed": 1221, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101138783, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 2508, "frames_processed": 1259, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101140371, "event": "barge_in", "state": "PRESENTING", "text": "Can can we"}
+{"setup": "C", "lite": false, "wall_ms": 1796101143851, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 2584, "frames_processed": 1297, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101145704, "event": "turn", "state": "LISTENING", "text": "Can can we go back to the first slide and you can explain it to me a bit more in there?", "intent": "go_back"}
+{"setup": "C", "lite": false, "wall_ms": 1796101146031, "turn": 10, "kind": "go_back", "transcript": "Can can we go back to the first slide and you can explain it to me a bit more in there?", "t_speech_end": 195396415.88854778, "speech_end_src": "livekit_user_state", "t_turn_committed": 195397162.220166, "t_llm_first_token": null, "barge_in": true, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195397489.454875, "t_playback_start": 195397489.454875, "latency_ms": 1074}
+{"setup": "C", "lite": false, "wall_ms": 1796101148908, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 2660, "frames_processed": 1335, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101151692, "event": "barge_in", "state": "PRESENTING", "text": "No. I asked you to go"}
+{"setup": "C", "lite": false, "wall_ms": 1796101153767, "event": "turn", "state": "LISTENING", "text": "No. I asked you to go back to first slide.", "intent": "go_back"}
+{"setup": "C", "lite": false, "wall_ms": 1796101153965, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 2736, "frames_processed": 1373, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101154055, "turn": 11, "kind": "go_back", "transcript": "No. I asked you to go back to first slide.", "t_speech_end": 195403765.378436, "speech_end_src": "livekit_user_state", "t_turn_committed": 195405225.97625, "t_llm_first_token": null, "barge_in": true, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195405513.80175, "t_playback_start": 195405513.80175, "latency_ms": 1748}
+{"setup": "C", "lite": false, "wall_ms": 1796101159010, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 2812, "frames_processed": 1411, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101163118, "event": "nod_armed", "state": "AWAITING_YESNO"}
+{"setup": "C", "lite": false, "wall_ms": 1796101164097, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 2888, "frames_processed": 1449, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101165836, "event": "turn", "state": "AWAITING_YESNO", "text": "Yeah. Let's go back to the last slide.", "intent": "go_back"}
+{"setup": "C", "lite": false, "wall_ms": 1796101166131, "turn": 12, "kind": "go_back", "transcript": "Yeah. Let's go back to the last slide.", "t_speech_end": 195416616.28036264, "speech_end_src": "livekit_user_state", "t_turn_committed": 195417294.478291, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195417589.30412498, "t_playback_start": 195417589.30412498, "latency_ms": 973}
+{"setup": "C", "lite": false, "wall_ms": 1796101167991, "event": "resume", "state": "AWAITING_YESNO", "slide": 0, "step": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101169173, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 2964, "frames_processed": 1487, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101170605, "event": "nod_armed", "state": "AWAITING_YESNO"}
+{"setup": "C", "lite": false, "wall_ms": 1796101173645, "event": "turn", "state": "AWAITING_YESNO", "text": "Yeah. Let's go back to the last slide.", "intent": "go_back"}
+{"setup": "C", "lite": false, "wall_ms": 1796101173938, "turn": 13, "kind": "go_back", "transcript": "Yeah. Let's go back to the last slide.", "t_speech_end": 195424416.3800447, "speech_end_src": "livekit_user_state", "t_turn_committed": 195425103.61420798, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195425396.25108302, "t_playback_start": 195425396.25108302, "latency_ms": 980}
+{"setup": "C", "lite": false, "wall_ms": 1796101174218, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 3040, "frames_processed": 1525, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101175817, "event": "resume", "state": "AWAITING_YESNO", "slide": 0, "step": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101179277, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 3116, "frames_processed": 1563, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101179962, "event": "barge_in", "state": "PRESENTING", "text": "Let's go back to the last"}
+{"setup": "C", "lite": false, "wall_ms": 1796101180795, "event": "turn", "state": "LISTENING", "text": "Let's go back to the last slide.", "intent": "go_back"}
+{"setup": "C", "lite": false, "wall_ms": 1796101181113, "turn": 14, "kind": "go_back", "transcript": "Let's go back to the last slide.", "t_speech_end": 195431565.85016367, "speech_end_src": "livekit_user_state", "t_turn_committed": 195432253.203833, "t_llm_first_token": null, "barge_in": true, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195432571.32837498, "t_playback_start": 195432571.32837498, "latency_ms": 1005}
+{"setup": "C", "lite": false, "wall_ms": 1796101182959, "event": "resume", "state": "LISTENING", "slide": 0, "step": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101184385, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 3193, "frames_processed": 1602, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101185822, "event": "nod_armed", "state": "AWAITING_YESNO"}
+{"setup": "C", "lite": false, "wall_ms": 1796101187631, "event": "turn", "state": "AWAITING_YESNO", "text": "Yeah. Sure.", "intent": "yes"}
+{"setup": "C", "lite": false, "wall_ms": 1796101187631, "event": "nod_window", "state": "AWAITING_YESNO", "fired": false, "resolved_by": "voice"}
+{"setup": "C", "lite": false, "wall_ms": 1796101187925, "turn": 15, "kind": "yesno", "transcript": "Yeah. Sure.", "t_speech_end": 195438216.11682495, "speech_end_src": "livekit_user_state", "t_turn_committed": 195439089.600625, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195439382.976625, "t_playback_start": 195439382.976625, "latency_ms": 1167}
+{"setup": "C", "lite": false, "wall_ms": 1796101189459, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 3269, "frames_processed": 1640, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101191785, "event": "nod_armed", "state": "AWAITING_YESNO"}
+{"setup": "C", "lite": false, "wall_ms": 1796101194462, "event": "turn", "state": "AWAITING_YESNO", "text": "Yes.", "intent": "yes"}
+{"setup": "C", "lite": false, "wall_ms": 1796101194462, "event": "nod_window", "state": "AWAITING_YESNO", "fired": false, "resolved_by": "voice"}
+{"setup": "C", "lite": false, "wall_ms": 1796101194526, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 3345, "frames_processed": 1678, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101194752, "turn": 16, "kind": "yesno", "transcript": "Yes.", "t_speech_end": 195444065.99207702, "speech_end_src": "livekit_user_state", "t_turn_committed": 195445920.26662502, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195446210.546833, "t_playback_start": 195446210.546833, "latency_ms": 2145}
+{"setup": "C", "lite": false, "wall_ms": 1796101199577, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 3421, "frames_processed": 1716, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101202216, "event": "turn", "state": "AWAITING_ANSWER", "text": "30%.", "intent": "answer_wrong"}
+{"setup": "C", "lite": false, "wall_ms": 1796101202217, "event": "answer", "state": "AWAITING_ANSWER", "kind": "wrong", "by": "voice"}
+{"setup": "C", "lite": false, "wall_ms": 1796101202503, "turn": 17, "kind": "answer", "transcript": "30%.", "t_speech_end": 195452716.84078902, "speech_end_src": "livekit_user_state", "t_turn_committed": 195453674.996166, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195453961.463916, "t_playback_start": 195453961.463916, "latency_ms": 1245}
+{"setup": "C", "lite": false, "wall_ms": 1796101204588, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 3496, "frames_processed": 1754, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101209621, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 3572, "frames_processed": 1792, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101213119, "event": "nod_armed", "state": "AWAITING_YESNO"}
+{"setup": "C", "lite": false, "wall_ms": 1796101214688, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 3648, "frames_processed": 1830, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101217736, "event": "turn", "state": "AWAITING_YESNO", "text": "Yeah. When do we have holidays?", "intent": "yes"}
+{"setup": "C", "lite": false, "wall_ms": 1796101217736, "event": "nod_window", "state": "AWAITING_YESNO", "fired": false, "resolved_by": "voice"}
+{"setup": "C", "lite": false, "wall_ms": 1796101218022, "turn": 18, "kind": "yesno", "transcript": "Yeah. When do we have holidays?", "t_speech_end": 195468566.40455186, "speech_end_src": "livekit_user_state", "t_turn_committed": 195469194.42391598, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195469479.723375, "t_playback_start": 195469479.723375, "latency_ms": 913}
+{"setup": "C", "lite": false, "wall_ms": 1796101219764, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 3724, "frames_processed": 1868, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101222936, "event": "turn", "state": "LISTENING", "text": "When do we have holidays?", "intent": "ask"}
+{"setup": "C", "lite": false, "wall_ms": 1796101224078, "usage": "llm", "prompt_tokens": 450, "completion_tokens": 19, "total_tokens": 469, "cost": 5.26e-05, "is_byok": false}
+{"setup": "C", "lite": false, "wall_ms": 1796101224420, "turn": 19, "kind": "ask", "transcript": "When do we have holidays?", "t_speech_end": 195473616.40915176, "speech_end_src": "livekit_user_state", "t_turn_committed": 195474393.965625, "t_llm_first_token": 195475535.74216598, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195475877.673791, "t_playback_start": 195475877.673791, "latency_ms": 2261}
+{"setup": "C", "lite": false, "wall_ms": 1796101224834, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 3800, "frames_processed": 1906, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101229912, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 3876, "frames_processed": 1944, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101231326, "event": "resume", "state": "LISTENING", "slide": 2, "step": 6}
+{"setup": "C", "lite": false, "wall_ms": 1796101232870, "event": "barge_in", "state": "PRESENTING", "text": "I think that's"}
+{"setup": "C", "lite": false, "wall_ms": 1796101234689, "event": "turn", "state": "LISTENING", "text": "I think that's it. I don't have any doubts.", "intent": "ask"}
+{"setup": "C", "lite": false, "wall_ms": 1796101235041, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 3953, "frames_processed": 1983, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101235555, "usage": "llm", "prompt_tokens": 485, "completion_tokens": 18, "total_tokens": 503, "cost": 5.57e-05, "is_byok": false}
+{"setup": "C", "lite": false, "wall_ms": 1796101236604, "turn": 20, "kind": "ask", "transcript": "I think that's it. I don't have any doubts.", "t_speech_end": 195485366.44932067, "speech_end_src": "livekit_user_state", "t_turn_committed": 195486147.88599998, "t_llm_first_token": 195487013.241291, "barge_in": true, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195488062.1725, "t_playback_start": 195488062.1725, "latency_ms": 2696}
+{"setup": "C", "lite": false, "wall_ms": 1796101240044, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 4028, "frames_processed": 2021, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101243383, "event": "resume", "state": "LISTENING", "slide": 2, "step": 6}
+{"setup": "C", "lite": false, "wall_ms": 1796101244569, "event": "barge_in", "state": "PRESENTING", "text": "Yeah. So we multiply"}
+{"setup": "C", "lite": false, "wall_ms": 1796101245135, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 4104, "frames_processed": 2059, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101250188, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 4180, "frames_processed": 2097, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101253370, "event": "turn", "state": "LISTENING", "text": "Yeah. So we multiply by the numbers so that the denominator becomes 100, and we multiply by the same number to the denominator.", "intent": "ask"}
+{"setup": "C", "lite": false, "wall_ms": 1796101254093, "usage": "llm", "prompt_tokens": 489, "completion_tokens": 20, "total_tokens": 509, "cost": 5.69e-05, "is_byok": false}
+{"setup": "C", "lite": false, "wall_ms": 1796101254390, "turn": 21, "kind": "ask", "transcript": "Yeah. So we multiply by the numbers so that the denominator becomes 100, and we multiply by the same number to the denominator.", "t_speech_end": 195504017.1623734, "speech_end_src": "livekit_user_state", "t_turn_committed": 195504828.392416, "t_llm_first_token": 195505535.128833, "barge_in": true, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195505847.659208, "t_playback_start": 195505847.659208, "latency_ms": 1830}
+{"setup": "C", "lite": false, "wall_ms": 1796101255326, "event": "vision_stats", "fps": 8, "ms": 25, "frames_seen": 4257, "frames_processed": 2136, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101260131, "event": "resume", "state": "LISTENING", "slide": 2, "step": 6}
+{"setup": "C", "lite": false, "wall_ms": 1796101260351, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 4333, "frames_processed": 2174, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101263798, "event": "nod_armed", "state": "AWAITING_YESNO"}
+{"setup": "C", "lite": false, "wall_ms": 1796101265419, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 4409, "frames_processed": 2212, "dropped_busy": 5}
+{"setup": "C", "lite": false, "wall_ms": 1796101266236, "event": "turn", "state": "AWAITING_YESNO", "text": "No. Nothing else.", "intent": "no"}
+{"setup": "C", "lite": false, "wall_ms": 1796101266236, "event": "nod_window", "state": "AWAITING_YESNO", "fired": false, "resolved_by": "voice"}
+{"setup": "C", "lite": false, "wall_ms": 1796101266542, "turn": 22, "kind": "yesno", "transcript": "No. Nothing else.", "t_speech_end": 195516866.518577, "speech_end_src": "livekit_user_state", "t_turn_committed": 195517694.01025, "t_llm_first_token": null, "barge_in": false, "echo_dropped": 0, "llm_timeout": false, "t_tts_first_audio": 195517999.63154098, "t_playback_start": 195517999.63154098, "latency_ms": 1133}
+{"setup": "C", "lite": false, "wall_ms": 1796101268821, "event": "lesson_end", "state": "ENDED"}
+{"setup": "C", "lite": false, "wall_ms": 1796101270494, "event": "vision_stats", "fps": 8, "ms": 26, "frames_seen": 4485, "frames_processed": 2250, "dropped_busy": 5}

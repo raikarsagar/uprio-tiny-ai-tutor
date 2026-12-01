@@ -1,0 +1,22 @@
+[project]
+name = "tutor-livekit"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.14.5",
+    "livekit-agents[deepgram,openai,silero,turn-detector]~=1.8",
+    "livekit-api>=1.2.3",
+    "mediapipe>=1.2.3",
+    "numpy>=2.4.6",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

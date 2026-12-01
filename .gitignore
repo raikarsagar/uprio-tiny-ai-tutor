@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+__pycache__/
+models/*.task
+metrics/*.jsonl
+.DS_Store
+.impeccable/
+logs/_dryrun/
+*.pdf
