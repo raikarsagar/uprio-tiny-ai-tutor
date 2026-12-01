@@ -7,6 +7,13 @@ Two implementations share one deck (`web/deck`) and one lesson script (`web/deck
 - `tutor-browser/`: everything in the browser plus a small Node key server (Setup A)
 - `tutor-livekit/`: a LiveKit Agents voice agent in Python (Setup B; called "C" in the plan files, script arguments and metrics file names)
 
+## Demo videos and explainer
+| What | Link |
+|---|---|
+| Setup A (browser tutor) demo video | https://drive.google.com/file/d/16w_AlS3cmCa9pLgZR3pDKSp7R1rKHtCK/view?usp=sharing |
+| Setup B (LiveKit agent) demo video | https://drive.google.com/file/d/1k1YTJmOHyxRhj05CRMoEcK6GexYtXZwv/view?usp=sharing |
+| Explainer page: overall approach, modules, Setup A and B architecture diagrams, measured comparison | https://claude.ai/artifact/XS1LKtcFBfU6XB6X6J1zxZ?sk=SsIBqxYICB9sfm5LW-Nq5w |
+
 ## Documents in this repo
 | File | What it contains |
 |---|---|
