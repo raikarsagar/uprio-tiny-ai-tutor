@@ -1,0 +1,548 @@
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Tiny AI Tutor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<style>
+/* Layout: sticky section index on the left, one reading column on the right.
+   Diagrams: teal = audio path, violet = camera path, ink = decisions. Charts: blue = Approach A, orange = Approach B. */
+:root {
+  --bg: #EEF1EF; --surface: #F8FAF8; --ink: #15201B; --muted: #4F5D56; --line: #C5CFC9; --chip: #E1E8E4;
+  --audio: #0B6E64; --audio-soft: #D6ECE8; --vision: #6B4FA8; --vision-soft: #E7E0F4; --warn: #8A2C1A; --good: #1D6B3A;
+  --serA: #1F6FB8; --serB: #C4541A; --grid: #DCE3DF;
+  --display: "Instrument Serif", Georgia, serif; --body: "Instrument Sans", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+/* Light only, by request: no dark-theme overrides. */
+:root { color-scheme: light; }
+b, strong { font-weight: 500; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--body); padding-block: 32px 80px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 1180px; margin: 0 auto; }
+header { max-width: 780px; margin-bottom: 40px; }
+.eyebrow { font: 500 12px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
+h1 { font: 400 clamp(38px, 6vw, 60px)/1.04 var(--display); margin: 0 0 18px; text-wrap: balance; }
+h2 { font: 400 clamp(28px, 3.4vw, 36px)/1.15 var(--display); margin: 0 0 14px; text-wrap: balance; }
+h3 { font: 500 17px/1.35 var(--body); margin: 28px 0 8px; }
+p { margin: 0 0 14px; max-width: 70ch; }
+.lede { font-size: 18px; }
+.layout { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 48px; align-items: start; }
+nav { position: sticky; top: 24px; font-size: 14px; }
+nav ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+nav a { display: block; padding: 5px 0 5px 12px; border-left: 2px solid var(--line); color: var(--muted); text-decoration: none; }
+nav a:hover, nav a:focus-visible { color: var(--ink); border-left-color: var(--ink); outline: none; }
+@media (max-width: 880px) {
+  .layout { grid-template-columns: 1fr; gap: 20px; }
+  nav { position: static; overflow-x: auto; }
+  nav ol { display: flex; gap: 8px; }
+  nav a { border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; white-space: nowrap; }
+}
+main { min-width: 0; }
+section { padding-block: 28px 44px; scroll-margin-top: 16px; border-top: 1px solid var(--line); }
+section:first-of-type { border-top: 0; padding-top: 0; }
+code { font: 400 .88em var(--mono); background: var(--chip); padding: 1px 6px; border-radius: 4px; overflow-wrap: anywhere; }
+a { color: var(--ink); }
+figure { margin: 22px 0 8px; }
+.scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; max-width: 80ch; }
+svg { display: block; width: 100%; height: auto; color: var(--ink); }
+svg.w1 { min-width: 900px; } svg.w2 { min-width: 860px; } svg.w3 { min-width: 560px; max-width: 700px; } svg.w4 { min-width: 880px; }
+.box { fill: var(--surface); stroke-width: 1.6; } .a { stroke: var(--audio); } .v { stroke: var(--vision); } .k { stroke: var(--ink); stroke-width: 2.2; }
+.cloud { fill: none; stroke: var(--muted); stroke-width: 1.4; stroke-dasharray: 5 4; }
+.zone { fill: none; stroke: var(--line); stroke-width: 1.4; }
+.band-a { fill: var(--audio-soft); } .band-v { fill: var(--vision-soft); }
+.t { font: 500 13px var(--mono); fill: currentColor; text-anchor: middle; } .s { font: 400 11.5px var(--body); fill: var(--muted); text-anchor: middle; }
+.lab { font: 400 12px var(--body); fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
+svg.w1 .lane, svg.w4 .lane { font-size: 16px; } svg.w1 .s { font-size: 12px; } svg.w1 .lab { font-size: 12.5px; } .lab.c { text-anchor: middle; } .lab.e { text-anchor: end; }
+.lane { font: 500 14px var(--body); letter-spacing: 0; } svg text.lane { stroke: none; } .lane.a { fill: var(--audio); } .lane.v { fill: var(--vision); } .lane.k { fill: var(--ink); }
+.ln { stroke: currentColor; stroke-width: 1.5; fill: none; } .dash { stroke-dasharray: 5 4; }
+.badge { fill: var(--ink); } .badge-t { font: 500 12px var(--body); fill: var(--bg); text-anchor: middle; }
+.curve { fill: none; stroke: var(--vision); stroke-width: 2.4; } .thr { stroke: var(--warn); stroke-width: 1.3; stroke-dasharray: 6 4; }
+.axis { stroke: var(--muted); stroke-width: 1.2; }
+.tbl { overflow-x: auto; margin: 14px 0; }
+table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); }
+th { font: 600 13.5px var(--body); color: var(--ink); }
+td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.note { border-left: 3px solid var(--warn); padding: 4px 0 4px 14px; margin: 18px 0; max-width: 74ch; }
+.note strong { color: var(--warn); } .ok { border-left-color: var(--good); } .ok strong { color: var(--good); }
+.st { font: 500 13px var(--mono); fill: currentColor; text-anchor: middle; } .ss { font: 400 12px var(--body); fill: var(--muted); text-anchor: middle; }
+.el { font: 400 12.5px var(--body); fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; } .el.c { text-anchor: middle; }
+ul.tight { margin: 8px 0 14px; padding-left: 20px; max-width: 72ch; } ul.tight li { margin: 5px 0; }
+.mods { display: grid; margin: 10px 0 0; }
+.mod { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 4px 20px; padding: 11px 0; border-top: 1px solid var(--line); }
+.mod:last-child { border-bottom: 1px solid var(--line); }
+.mod .f { font: 500 13px/1.5 var(--mono); overflow-wrap: anywhere; }
+.mod p { margin: 0; max-width: none; font-size: 15px; }
+@media (max-width: 640px) { .mod { grid-template-columns: 1fr; } }
+.pill { display: inline-block; font: 500 11px/1 var(--mono); letter-spacing: .04em; padding: 4px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pill.up { color: var(--good); } .pill.down { color: var(--warn); } .pill.same { color: var(--muted); }
+.verdicts { display: grid; gap: 0; margin: 12px 0; }
+.verdict { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid var(--line); align-items: start; }
+.verdict:last-child { border-bottom: 1px solid var(--line); }
+.verdict p { margin: 0; max-width: none; }
+@media (max-width: 560px) { .verdict { grid-template-columns: 1fr; gap: 6px; } }
+/* chart */
+.chart-wrap { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; position: relative; }
+.legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; margin: 0 0 8px; }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.legend i { width: 14px; height: 10px; border-radius: 3px; display: inline-block; }
+.bar-a { fill: var(--serA); } .bar-b { fill: var(--serB); } .gridl { stroke: var(--grid); stroke-width: 1; }
+.tick { font: 400 11px var(--body); fill: var(--muted); font-variant-numeric: tabular-nums; }
+.cat { font: 500 12.5px var(--body); fill: var(--ink); }
+.hit { fill: transparent; cursor: default; }
+.tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--bg); font-size: 13px; line-height: 1.4; padding: 8px 10px; border-radius: 6px; max-width: 260px; box-shadow: 0 4px 16px rgb(0 0 0 / .18); }
+details { margin: 12px 0; } summary { cursor: pointer; color: var(--muted); font-size: 14px; }
+summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) { .bar-a, .bar-b { transition: opacity .15s; } }
+.dim { opacity: .35; }
+@media print {
+  nav { display: none; }
+  svg.w1, svg.w2, svg.w3, svg.w4 { min-width: 0 !important; width: 100%; }
+  .scroll, .tbl { overflow: visible; }
+  table { min-width: 0; }
+  figure, .scroll, tr { break-inside: avoid; }
+  h2, h3 { break-after: avoid; }
+}
+</style>
+
+<div class="wrap">
+<header>
+  <p class="eyebrow">UPRIO assignment · voice tutor · two builds of one design</p>
+  <h1>Tiny AI Tutor</h1>
+  <p class="lede">A voice tutor that teaches a 12-year-old to turn fractions into percentages across three slides. It speaks one line at a time and reveals the slide in step, answers doubts mid-lesson, handles "say that again" and "go back", stops when a hand goes up, and takes a nod as yes. The pipeline is speech to text, then an LLM, then text to speech, with no speech-to-speech model.</p>
+  <p>The same tutor was built twice. <b>Approach A</b> runs everything in the browser. <b>Approach B</b> runs the tutor as a LiveKit voice agent in Python, with the browser as a thin client. Both share one lesson, one set of rules and one state machine, so the comparison below isolates the plumbing.</p>
+</header>
+
+<div class="layout">
+<nav aria-label="Sections"><ol>
+  <li><a href="#core">The shared design</a></li>
+  <li><a href="#brain">State machine and rules</a></li>
+  <li><a href="#gestures">Gesture recognition</a></li>
+  <li><a href="#a">Approach A: browser</a></li>
+  <li><a href="#b">Approach B: LiveKit</a></li>
+  <li><a href="#diff">A and B side by side</a></li>
+  <li><a href="#results">Measured results</a></li>
+  <li><a href="#findings">What got better or worse</a></li>
+  <li><a href="#next">Next steps</a></li>
+</ol></nav>
+
+<main>
+<section id="core">
+  <h2>The shared design: one brain, two bodies</h2>
+  <p>Everything that decides what the tutor does is written once and kept identical in both approaches (JavaScript in A, a line-by-line Python port in B). Only the parts that touch hardware and the network differ.</p>
+  <figure>
+    <div class="scroll">
+    <svg class="w4" viewBox="0 0 1060 360" role="img" aria-label="A shared core of lesson data, controller, intent rules, echo filter and gesture detectors sits in the middle. On the left, Approach A connects it to browser modules. On the right, Approach B connects it to LiveKit and a Python agent.">
+      <rect class="zone" x="10" y="10" width="300" height="340" rx="10"/><text class="lane k" x="26" y="34">Approach A · in the browser tab</text>
+      <rect class="zone" x="750" y="10" width="300" height="340" rx="10"/><text class="lane k" x="766" y="34">Approach B · LiveKit + Python agent</text>
+      <rect class="box k" x="380" y="50" width="300" height="270" rx="10"/>
+      <text class="t" x="530" y="78">Shared core</text>
+      <text class="s" x="530" y="106">lesson.json + slides (what to say and reveal)</text>
+      <text class="s" x="530" y="130">controller: the lesson state machine</text>
+      <text class="s" x="530" y="154">intent rules (repeat, go back, yes, no, answer)</text>
+      <text class="s" x="530" y="178">echo filter (is this the tutor's own voice?)</text>
+      <text class="s" x="530" y="202">hand-raise and nod detectors</text>
+      <text class="s" x="530" y="226">LLM prompt + sentence splitter</text>
+      <text class="s" x="530" y="250">all thresholds (one config)</text>
+      <text class="s" x="530" y="282">59 JS tests · 40 Python tests,</text>
+      <text class="s" x="530" y="300">same shared cases and scenarios</text>
+      <!-- A side -->
+      <g><rect class="box a" x="30" y="56" width="260" height="40" rx="6"/><text class="s" x="160" y="81">mic → Deepgram STT socket (browser)</text></g>
+      <g><rect class="box a" x="30" y="108" width="260" height="40" rx="6"/><text class="s" x="160" y="133">cached audio + Deepgram TTS socket</text></g>
+      <g><rect class="box v" x="30" y="160" width="260" height="40" rx="6"/><text class="s" x="160" y="185">MediaPipe in the tab (GPU)</text></g>
+      <g><rect class="box k" x="30" y="212" width="260" height="40" rx="6"/><text class="s" x="160" y="237">deck drawn directly in the page</text></g>
+      <g><rect class="box k" x="30" y="264" width="260" height="40" rx="6"/><text class="s" x="160" y="289">small Node server: keys and LLM proxy</text></g>
+      <!-- B side -->
+      <g><rect class="box a" x="770" y="56" width="260" height="40" rx="6"/><text class="s" x="900" y="81">mic → WebRTC → agent's STT plugin</text></g>
+      <g><rect class="box a" x="770" y="108" width="260" height="40" rx="6"/><text class="s" x="900" y="133">agent's TTS plugin → WebRTC → page</text></g>
+      <g><rect class="box v" x="770" y="160" width="260" height="40" rx="6"/><text class="s" x="900" y="185">camera → WebRTC → MediaPipe on agent</text></g>
+      <g><rect class="box k" x="770" y="212" width="260" height="40" rx="6"/><text class="s" x="900" y="237">deck driven by RPC from the agent</text></g>
+      <g><rect class="box k" x="770" y="264" width="260" height="40" rx="6"/><text class="s" x="900" y="289">LiveKit server + token server</text></g>
+      <line class="ln" x1="290" y1="185" x2="378" y2="185"/><text class="lab c" x="334" y="177">io object</text>
+      <line class="ln" x1="682" y1="185" x2="770" y2="185"/><text class="lab c" x="726" y="177">io object</text>
+    </svg></div>
+    <figcaption>The controller never touches a microphone, socket or timer. Each approach hands it an <code>io</code> object (speak, stop, ask the LLM, show a slide, set a timer, arm the nod detector). The tests hand it fakes and a virtual clock, which is how all 8 video moments are tested without a microphone.</figcaption>
+  </figure>
+
+  <h3>The shared modules</h3>
+  <div class="mods">
+    <div class="mod"><div class="f">lesson.json, slides.html, deck.js</div><p>Three slides and the lesson script: one spoken line per step plus the element it reveals, the check-ins ("Shall we move on?") with what to do on yes, no and silence, the quiz question with its accepted answer, hint and wait times, and the text the LLM may answer from.</p></div>
+    <div class="mod"><div class="f">controller</div><p>The state machine. Holds the cursor (slide and line), a saved position per slide, what is revealed, the last complete thing said, and recent turns. Reacts to three inputs: interim speech, committed turns and gestures.</p></div>
+    <div class="mod"><div class="f">intents</div><p>Rules in <code>shared/intents.json</code>, checked in a fixed order: filler word, repeat, go back, next, yes and no (only while a yes/no is pending, "no" first so "no, not yet" is a no), quiz answer, trailing off, and finally "ask the LLM".</p></div>
+    <div class="mod"><div class="f">echo filter</div><p>Text heard while the tutor talks (and for 1.5 s after) is dropped when its longest unbroken run of words shared with the tutor's line is at least 3 and covers 70% of what was heard. Numbers are turned into words first.</p></div>
+    <div class="mod"><div class="f">gesture detectors</div><p>Hand raise and nod, as plain number-in, event-out functions. Details below.</p></div>
+    <div class="mod"><div class="f">LLM prompt + splitter</div><p>Gemini 2.5 Flash-Lite through OpenRouter, reasoning off, at most 2 spoken sentences, answer only from the current slide, steer off-topic questions back. The stream is cut into sentences so speech starts after the first one.</p></div>
+    <div class="mod"><div class="f">metrics</div><p>One record per turn with timestamps for end of speech, turn committed, LLM first token and first sound, plus events such as barge-ins, echo drops, gestures and errors. Both approaches write the same schema.</p></div>
+  </div>
+</section>
+
+<section id="brain">
+  <h2>The state machine and its rules</h2>
+  <p>After any interruption, "resume" means going back to the cursor: the interrupted line is spoken again from its start, and an asked question is asked again.</p>
+  <figure>
+    <div class="scroll">
+    <svg class="w2" viewBox="0 0 960 510" role="img" aria-label="Lesson state machine. Presenting is the hub: it moves to awaiting yes or no on a check-in, awaiting answer on a quiz question, listening on a barge-in or raised hand, paused on the pause button, and ended after the last slide. Listening goes to thinking for an LLM doubt, then answering, then back to listening, and resumes presenting at the cursor.">
+      <defs><marker id="msm" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="currentColor"/></marker></defs>
+      <circle cx="40" cy="270" r="8" fill="currentColor"/>
+      <path class="ln" d="M48 270 H170" marker-end="url(#msm)"/>
+      <rect class="box k" x="170" y="245" width="210" height="52" rx="8"/><text class="st" x="275" y="267">PRESENTING</text><text class="ss" x="275" y="285">speaking the slide lines</text>
+      <rect class="box" x="20" y="150" width="100" height="50" rx="8"/><text class="st" x="70" y="172">ENDED</text><text class="ss" x="70" y="189">lesson over</text>
+      <rect class="box" x="20" y="340" width="100" height="50" rx="8"/><text class="st" x="70" y="362">PAUSED</text><text class="ss" x="70" y="379">timers held</text>
+      <rect class="box" x="520" y="55" width="200" height="50" rx="8"/><text class="st" x="620" y="77">AWAITING_YESNO</text><text class="ss" x="620" y="94">check-in pending</text>
+      <rect class="box" x="520" y="435" width="200" height="50" rx="8"/><text class="st" x="620" y="457">AWAITING_ANSWER</text><text class="ss" x="620" y="474">quiz pending</text>
+      <rect class="box a" x="520" y="245" width="200" height="52" rx="8"/><text class="st" x="620" y="267">LISTENING</text><text class="ss" x="620" y="285">student has the floor</text>
+      <rect class="box a" x="790" y="150" width="160" height="50" rx="8"/><text class="st" x="870" y="172">THINKING</text><text class="ss" x="870" y="189">waiting for the LLM</text>
+      <rect class="box a" x="790" y="340" width="160" height="50" rx="8"/><text class="st" x="870" y="362">ANSWERING</text><text class="ss" x="870" y="379">speaking the answer</text>
+      <path class="ln" d="M200 245 V175 H120" marker-end="url(#msm)"/><text class="el" x="208" y="212">last slide done</text>
+      <path class="ln" d="M200 297 V355 H120" marker-end="url(#msm)"/><text class="el" x="126" y="349">Pause</text>
+      <path class="ln" d="M120 375 H232 V297" marker-end="url(#msm)"/><text class="el" x="126" y="393">Resume</text>
+      <path class="ln" d="M320 245 V70 H520" marker-end="url(#msm)"/><text class="el" x="332" y="62">check-in asked</text>
+      <path class="ln" d="M520 92 H350 V245" marker-end="url(#msm)"/><text class="el" x="360" y="112">yes, nod or timeout</text>
+      <path class="ln" d="M320 297 V470 H520" marker-end="url(#msm)"/><text class="el" x="332" y="490">question asked</text>
+      <path class="ln" d="M520 448 H350 V297" marker-end="url(#msm)"/><text class="el" x="360" y="440">answer or timeout</text>
+      <path class="ln" d="M380 260 H520" marker-end="url(#msm)"/><text class="el c" x="450" y="253">barge-in or hand up</text>
+      <path class="ln" d="M520 283 H380" marker-end="url(#msm)"/><text class="el c" x="450" y="301">resume at cursor</text>
+      <path class="ln" d="M620 105 V245" marker-end="url(#msm)"/><text class="el" x="628" y="180">no</text>
+      <path class="ln" d="M690 245 V175 H790" marker-end="url(#msm)"/><text class="el" x="698" y="166">doubt for the LLM</text>
+      <path class="ln" d="M870 200 V340" marker-end="url(#msm)"/><text class="el" x="878" y="275">first sentence</text>
+      <path class="ln" d="M790 365 H690 V297" marker-end="url(#msm)"/><text class="el" x="698" y="358">answer done</text>
+    </svg></div>
+    <figcaption>PRESENTING is the hub. Teal states are the student's turn: an LLM doubt loops through THINKING and ANSWERING back to LISTENING, so a follow-up question needs no extra step.</figcaption>
+  </figure>
+  <ul class="tight">
+    <li><b>Barge-in</b> needs at least 2 real words that are not echo. Deepgram's "speech started" signal alone never stops the tutor, because it also fires on the tutor's own voice.</li>
+    <li><b>Check-ins wait</b> 8, 10 and 10 s on slides 1 to 3, and 15 s when re-asked after "go back" (that is where the nod happens in the video script).</li>
+    <li><b>The quiz waits</b> 10 s, gives a hint, waits 8 s more, then gives the answer.</li>
+    <li><b>Silence timers pause on real words, not on noise,</b> and restart if no sentence follows within 4 s.</li>
+    <li><b>"Umm, wait, I think…"</b> is held for 2.5 s; more speech is joined to it, otherwise the tutor says "Take your time. What were you thinking?" and calls no LLM.</li>
+    <li><b>"Say that again"</b> replays the last complete thing said, including an LLM answer. A 1.5 s pause after each answer gives it room to land.</li>
+    <li><b>A raised hand</b> stops the tutor once; a hand kept up does not fire again.</li>
+  </ul>
+</section>
+
+<section id="gestures">
+  <h2>Gesture recognition</h2>
+  <p>Both approaches use the same two MediaPipe models on a 320 px copy of the frame, and the same detector maths. A runs them in the browser tab (GPU), B runs them in a worker thread of the Python agent (CPU).</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Model</th><th>Used for</th><th>Landmarks</th></tr></thead>
+    <tbody>
+      <tr><td>Pose Landmarker (lite), 5.8 MB</td><td>hand raise</td><td>nose, both wrists with visibility</td></tr>
+      <tr><td>Face Landmarker, 3.8 MB</td><td>nod</td><td>nose tip, forehead, chin, outer eye corners</td></tr>
+    </tbody></table></div>
+  <ul class="tight">
+    <li><b>Hand raise:</b> a visible wrist above the nose by 5% of the frame, held for 70% of the frames in 500 ms. Fires once per raise; the hand must be down for 1 s before it can fire again.</li>
+    <li><b>Nod:</b> pitch is the nose's drop below the eye line divided by face height, so distance does not matter. A nod is a dip of more than 0.022 below the resting position that returns within 0.011, lasting 150 ms to 1.2 s, with little sideways turning. It is only acted on during a check-in; at other times it is counted as a false fire.</li>
+    <li><b>Frame budget:</b> target 12 frames per second, cut to what fits 35% of one core when the cost passes 40%, never below 5.</li>
+  </ul>
+  <figure>
+    <div class="scroll">
+    <svg class="w3" viewBox="0 0 640 260" role="img" aria-label="A schematic head-pitch curve rising above the 0.022 threshold, then returning below 0.011 within the allowed time, which fires a nod.">
+      <defs><marker id="m3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker><marker id="m3s" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
+      <line class="axis" x1="60" y1="200" x2="610" y2="200"/><line class="axis" x1="60" y1="24" x2="60" y2="200"/>
+      <rect x="92" y="24" width="296" height="176" fill="var(--vision-soft)"/>
+      <line class="thr" x1="60" y1="125.2" x2="610" y2="125.2"/><line class="thr" x1="60" y1="162.6" x2="610" y2="162.6"/>
+      <path class="curve" d="M60 200 L78 178.7 L96 158 L114 138.3 L132 120.1 L150 103.8 L168 90 L186 78.8 L204 70.7 L222 65.7 L240 64 L258 65.7 L276 70.7 L294 78.8 L312 90 L330 103.8 L348 120.1 L366 138.3 L384 158 L402 178.7 L420 200 L600 200"/>
+      <circle cx="240" cy="64" r="5" fill="var(--vision)"/><circle cx="388" cy="162.6" r="5" fill="var(--ink)"/>
+      <text class="lab" x="250" y="52">peak above 0.022: head went down</text>
+      <text class="lab" x="398" y="176">back under 0.011: fire</text>
+      <text class="lab" x="560" y="120">0.022</text><text class="lab" x="560" y="157">0.011</text>
+      <line class="ln" x1="92" y1="222" x2="388" y2="222" marker-end="url(#m3)" marker-start="url(#m3s)"/>
+      <text class="lab c" x="240" y="240">150 ms to 1.2 s allowed</text>
+      <text class="lab c" x="60" y="216">0</text><text class="lab c" x="240" y="216">400</text><text class="lab c" x="420" y="216">800</text><text class="lab c" x="600" y="216">1200 ms</text>
+      <text class="lab" x="68" y="40">head pitch change from rest</text>
+    </svg></div>
+    <figcaption>A schematic of the nod rule, not recorded data. The nod is recognised when the head comes back up, so the recognition delay is roughly the length of the nod.</figcaption>
+  </figure>
+</section>
+
+<section id="a">
+  <h2>Approach A: everything in the browser</h2>
+  <p>The tab listens, watches, decides and speaks. A small Node server holds the API keys: it mints 30-second Deepgram tokens, proxies the LLM stream, and pre-generates the fixed lines.</p>
+  <figure>
+    <div class="scroll">
+    <svg class="w1" viewBox="0 0 1190 520" role="img" aria-label="In Approach A, the audio lane runs from the microphone through the worklet, speech to text and turn assembly to the controller, then from the controller through text to speech and the player to the speakers. The camera lane runs through MediaPipe and the gesture detectors to the controller. The controller calls the LLM through the Node server and drives the deck.">
+      <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
+      <rect class="band-a" x="0" y="84" width="1190" height="108" rx="8"/><rect class="band-v" x="0" y="374" width="1190" height="108" rx="8"/>
+      <text class="lane a" x="20" y="102">Audio in</text><text class="lane a" x="1170" y="102" text-anchor="end">Audio out</text><text class="lane v" x="20" y="392">Camera</text>
+      <rect class="box a" x="20" y="110" width="100" height="56" rx="6"/><text class="t" x="70" y="134">Microphone</text><text class="s" x="70" y="152">AEC · NS · AGC</text>
+      <rect class="box a" x="160" y="110" width="100" height="56" rx="6"/><text class="t" x="210" y="134">pcm-worklet</text><text class="s" x="210" y="152">16 kHz Int16</text>
+      <rect class="box a" x="300" y="110" width="100" height="56" rx="6"/><text class="t" x="350" y="134">stt.js</text><text class="s" x="350" y="152">WebSocket</text>
+      <rect class="box a" x="440" y="110" width="100" height="56" rx="6"/><text class="t" x="490" y="134">turn.js</text><text class="s" x="490" y="152">commit rule</text>
+      <line class="ln" x1="120" y1="138" x2="158" y2="138" marker-end="url(#ar)"/><text class="lab c" x="140" y="130">audio</text>
+      <line class="ln" x1="260" y1="138" x2="298" y2="138" marker-end="url(#ar)"/><text class="lab c" x="280" y="130">frames</text>
+      <line class="ln" x1="400" y1="138" x2="438" y2="138" marker-end="url(#ar)"/><text class="lab c" x="420" y="130">words</text>
+      <line class="ln" x1="540" y1="138" x2="588" y2="138" marker-end="url(#ar)"/><text class="lab c" x="564" y="130">turns</text>
+      <rect class="cloud" x="265" y="20" width="170" height="34" rx="17"/><text class="s" x="350" y="41">Deepgram nova-3</text>
+      <line class="ln" x1="322" y1="108" x2="322" y2="56" marker-end="url(#ar)"/><text class="lab e" x="316" y="86">PCM16</text>
+      <line class="ln" x1="378" y1="56" x2="378" y2="108" marker-end="url(#ar)"/><text class="lab" x="384" y="86">words, timings</text>
+      <rect class="box k" x="590" y="96" width="140" height="380" rx="8"/><text class="t" x="660" y="124">controller.js</text>
+      <text class="s" x="660" y="160">state machine</text><text class="s" x="660" y="182">intent rules</text><text class="s" x="660" y="204">echo filter</text><text class="s" x="660" y="226">silence timers</text><text class="s" x="660" y="248">resume cursor</text>
+      <rect class="box a" x="790" y="110" width="100" height="56" rx="6"/><text class="t" x="840" y="134">tts.js</text><text class="s" x="840" y="152">cache + socket</text>
+      <rect class="box a" x="930" y="110" width="100" height="56" rx="6"/><text class="t" x="980" y="134">player.js</text><text class="s" x="980" y="152">WebAudio</text>
+      <rect class="box a" x="1070" y="110" width="100" height="56" rx="6"/><text class="t" x="1120" y="134">Speakers</text><text class="s" x="1120" y="152">laptop</text>
+      <line class="ln" x1="730" y1="138" x2="788" y2="138" marker-end="url(#ar)"/><text class="lab c" x="759" y="130">line</text>
+      <line class="ln" x1="890" y1="138" x2="928" y2="138" marker-end="url(#ar)"/><text class="lab c" x="910" y="130">PCM</text>
+      <line class="ln" x1="1030" y1="138" x2="1068" y2="138" marker-end="url(#ar)"/><text class="lab c" x="1050" y="130">sound</text>
+      <rect class="cloud" x="755" y="20" width="170" height="34" rx="17"/><text class="s" x="840" y="41">Deepgram Aura-2</text>
+      <line class="ln" x1="812" y1="108" x2="812" y2="56" marker-end="url(#ar)"/><text class="lab e" x="806" y="86">Speak + Flush</text>
+      <line class="ln" x1="868" y1="56" x2="868" y2="108" marker-end="url(#ar)"/><text class="lab" x="874" y="86">PCM 24 kHz</text>
+      <text class="lab" x="790" y="182">40 fixed lines pre-generated at start</text>
+      <rect class="box k" x="790" y="250" width="100" height="56" rx="6"/><text class="t" x="840" y="274">llm.js</text><text class="s" x="840" y="292">sentence split</text>
+      <rect class="box k" x="930" y="250" width="100" height="56" rx="6"/><text class="t" x="980" y="274">server.js</text><text class="s" x="980" y="292">holds the keys</text>
+      <rect class="cloud" x="1070" y="250" width="100" height="56" rx="6"/><text class="t" x="1120" y="274">Gemini</text><text class="s" x="1120" y="292">via OpenRouter</text>
+      <line class="ln" x1="730" y1="266" x2="788" y2="266" marker-end="url(#ar)"/><text class="lab c" x="759" y="258">ask</text>
+      <line class="ln" x1="788" y1="292" x2="732" y2="292" marker-end="url(#ar)"/><text class="lab c" x="759" y="308">sentences</text>
+      <line class="ln" x1="890" y1="278" x2="928" y2="278" marker-end="url(#ar)"/><text class="lab c" x="909" y="270">fetch</text>
+      <line class="ln" x1="1030" y1="278" x2="1068" y2="278" marker-end="url(#ar)"/><text class="lab c" x="1049" y="270">chat</text>
+      <rect class="box v" x="20" y="400" width="100" height="56" rx="6"/><text class="t" x="70" y="424">Camera</text><text class="s" x="70" y="442">640 × 480</text>
+      <rect class="box v" x="160" y="400" width="100" height="56" rx="6"/><text class="t" x="210" y="424">vision.js</text><text class="s" x="210" y="442">320 px, ≤ 12 fps</text>
+      <rect class="box v" x="300" y="400" width="100" height="56" rx="6"/><text class="t" x="350" y="424">MediaPipe</text><text class="s" x="350" y="442">GPU in the tab</text>
+      <rect class="box v" x="440" y="400" width="100" height="56" rx="6"/><text class="t" x="490" y="424">detectors</text><text class="s" x="490" y="442">hand · nod</text>
+      <line class="ln" x1="120" y1="428" x2="158" y2="428" marker-end="url(#ar)"/><text class="lab c" x="140" y="420">frames</text>
+      <line class="ln" x1="260" y1="428" x2="298" y2="428" marker-end="url(#ar)"/><text class="lab c" x="280" y="420">canvas</text>
+      <line class="ln" x1="400" y1="428" x2="438" y2="428" marker-end="url(#ar)"/><text class="lab c" x="420" y="420">points</text>
+      <line class="ln" x1="540" y1="428" x2="588" y2="428" marker-end="url(#ar)"/><text class="lab c" x="564" y="420">events</text>
+      <rect class="box k" x="790" y="400" width="100" height="56" rx="6"/><text class="t" x="840" y="424">deck.js</text><text class="s" x="840" y="442">slides.html</text>
+      <line class="ln" x1="730" y1="428" x2="788" y2="428" marker-end="url(#ar)"/><text class="lab c" x="759" y="420">reveal</text>
+      <rect class="cloud" x="20" y="490" width="1150" height="26" rx="6"/>
+      <text class="s" x="595" y="507">Node server (port 5173): API keys · 30-second Deepgram tokens · LLM stream proxy · fixed-line pre-generation · metrics · static files. No audio or video passes through it.</text>
+    </svg></div>
+    <figcaption>Teal is the audio path, violet the camera path, dashed outlines are external services.</figcaption>
+  </figure>
+  <h3>Where echo is handled in A</h3>
+  <p>The tutor's voice leaves the laptop speakers and reaches the microphone. Four layers deal with it, in the order the sound travels: (1) an optional loopback that routes the tutor's audio through a local WebRTC connection so Chrome's echo canceller can use it as a reference (<code>?loopback=1</code>), (2) the browser's echo cancellation, noise suppression and gain control on the microphone, (3) the shared echo filter on the transcribed text, and (4) the 2-word barge-in gate.</p>
+  <p class="note ok"><strong>Measured.</strong> The built-in echo test (<code>?echotest=1</code>) lets the tutor talk for 23 s through the MacBook speakers with the mic live and nobody speaking. Deepgram transcribed 0 words, with no interims, both without and with the loopback. On this laptop the browser's own echo cancellation is enough.</p>
+</section>
+
+<section id="b">
+  <h2>Approach B: a LiveKit voice agent</h2>
+  <p>The browser only publishes the microphone and camera, plays the agent's voice, and redraws the slide when the agent tells it to. The tutor itself runs in Python as a LiveKit Agents worker.</p>
+  <figure>
+    <div class="scroll">
+    <svg class="w1" viewBox="0 0 1190 470" role="img" aria-label="In Approach B, the browser sends microphone and camera over WebRTC to the LiveKit server, which forwards them to the Python agent. The agent runs speech to text, the controller, text to speech and MediaPipe, and calls the browser by RPC to update the slides.">
+      <defs><marker id="br" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
+      <rect class="zone" x="10" y="40" width="250" height="380" rx="10"/><text class="lane k" x="26" y="64">Browser (thin client)</text>
+      <rect class="zone" x="330" y="40" width="190" height="380" rx="10"/><text class="lane k" x="346" y="64">LiveKit server</text>
+      <rect class="zone" x="590" y="40" width="590" height="380" rx="10"/><text class="lane k" x="606" y="64">Python agent (one per room)</text>
+      <rect class="box a" x="30" y="84" width="210" height="50" rx="6"/><text class="t" x="135" y="106">Microphone</text><text class="s" x="135" y="123">WebRTC echo cancellation</text>
+      <rect class="box v" x="30" y="150" width="210" height="50" rx="6"/><text class="t" x="135" y="172">Camera</text><text class="s" x="135" y="189">320 × 240, 15 fps</text>
+      <rect class="box a" x="30" y="216" width="210" height="50" rx="6"/><text class="t" x="135" y="238">Audio element</text><text class="s" x="135" y="255">plays the tutor</text>
+      <rect class="box k" x="30" y="282" width="210" height="50" rx="6"/><text class="t" x="135" y="304">deck.js + RPC handlers</text><text class="s" x="135" y="321">show, reveal, captions, debug</text>
+      <rect class="box k" x="30" y="348" width="210" height="50" rx="6"/><text class="t" x="135" y="370">Start / Pause</text><text class="s" x="135" y="387">RPC: ready, pause, resume</text>
+      <rect class="box k" x="350" y="84" width="150" height="314" rx="8"/><text class="t" x="425" y="112">SFU</text>
+      <text class="s" x="425" y="140">routes audio, video</text><text class="s" x="425" y="158">and RPC between</text><text class="s" x="425" y="176">the student and</text><text class="s" x="425" y="194">the agent</text>
+      <text class="s" x="425" y="230">runs locally:</text><text class="s" x="425" y="248">livekit-server --dev</text>
+      <line class="ln" x1="240" y1="109" x2="348" y2="109" marker-end="url(#br)"/><text class="lab c" x="294" y="101">Opus audio</text>
+      <line class="ln" x1="240" y1="175" x2="348" y2="175" marker-end="url(#br)"/><text class="lab c" x="294" y="167">video</text>
+      <line class="ln" x1="348" y1="241" x2="242" y2="241" marker-end="url(#br)"/><text class="lab c" x="294" y="233">tutor voice</text>
+      <line class="ln" x1="348" y1="307" x2="242" y2="307" marker-end="url(#br)"/><text class="lab c" x="294" y="299">RPC calls</text>
+      <line class="ln" x1="242" y1="373" x2="348" y2="373" marker-end="url(#br)"/><text class="lab c" x="294" y="365">RPC calls</text>
+      <rect class="box a" x="610" y="84" width="170" height="50" rx="6"/><text class="t" x="695" y="106">AgentSession in</text><text class="s" x="695" y="123">Silero VAD + Deepgram STT</text>
+      <rect class="box a" x="610" y="150" width="170" height="50" rx="6"/><text class="t" x="695" y="172">turn detector</text><text class="s" x="695" y="189">end-of-turn model</text>
+      <rect class="box k" x="820" y="84" width="170" height="182" rx="8"/><text class="t" x="905" y="108">controller.py</text>
+      <text class="s" x="905" y="134">same state machine</text><text class="s" x="905" y="152">same intent rules</text><text class="s" x="905" y="170">same echo filter</text><text class="s" x="905" y="188">owns interruptions</text><text class="s" x="905" y="206">framework reply off</text><text class="s" x="905" y="224">(StopResponse)</text>
+      <rect class="box a" x="610" y="216" width="170" height="50" rx="6"/><text class="t" x="695" y="238">AgentSession out</text><text class="s" x="695" y="255">session.say → Deepgram TTS</text>
+      <rect class="box v" x="610" y="282" width="170" height="50" rx="6"/><text class="t" x="695" y="304">vision worker</text><text class="s" x="695" y="321">MediaPipe, 1 thread, CPU</text>
+      <rect class="box k" x="1010" y="84" width="150" height="50" rx="6"/><text class="t" x="1085" y="106">llm_stream.py</text><text class="s" x="1085" y="123">OpenRouter, sentences</text>
+      <rect class="box k" x="820" y="282" width="170" height="50" rx="6"/><text class="t" x="905" y="304">io_livekit.py</text><text class="s" x="905" y="321">ordered RPC queue</text>
+      <line class="ln" x1="500" y1="109" x2="608" y2="109" marker-end="url(#br)"/>
+      <path class="ln" d="M500 175 H555 V307 H608" marker-end="url(#br)"/><text class="lab" x="560" y="296">frames</text>
+      <line class="ln" x1="608" y1="241" x2="502" y2="241" marker-end="url(#br)"/>
+      <path class="ln dash" d="M905 332 V346 H530 V320 H502" marker-end="url(#br)"/><text class="lab c" x="715" y="363">deck.show / deck.reveal / captions</text>
+      <line class="ln" x1="780" y1="109" x2="818" y2="109" marker-end="url(#br)"/><text class="lab c" x="799" y="101">text</text>
+      <line class="ln" x1="780" y1="175" x2="818" y2="175" marker-end="url(#br)"/><text class="lab c" x="799" y="167">turns</text>
+      <line class="ln" x1="818" y1="241" x2="782" y2="241" marker-end="url(#br)"/><text class="lab c" x="799" y="233">say</text>
+      <path class="ln" d="M780 307 H800 V258 H818" marker-end="url(#br)"/><text class="lab c" x="800" y="278">gestures</text>
+      <line class="ln" x1="990" y1="109" x2="1008" y2="109" marker-end="url(#br)"/>
+      <rect class="cloud" x="610" y="374" width="550" height="38" rx="8"/>
+      <text class="s" x="885" y="397">token server (port 5174): a fresh room and token per session</text>
+    </svg></div>
+    <figcaption>Speech, the camera and the slide updates all travel over one WebRTC connection through the LiveKit server. Deepgram and OpenRouter are called from the agent, not the browser.</figcaption>
+  </figure>
+  <h3>Design choices in B</h3>
+  <ul class="tight">
+    <li><b>The controller owns interruptions.</b> LiveKit's own interruption handling is switched off, so the echo filter, the 2-word gate and the resume behaviour match A exactly and the comparison stays fair.</li>
+    <li><b>The framework never replies on its own.</b> Every committed turn goes to the controller, which raises <code>StopResponse</code> and decides. Doubts are streamed from OpenRouter by our own code and spoken one sentence at a time with <code>session.say</code>.</li>
+    <li><b>End of turn</b> comes from LiveKit's turn-detector model plus a 0.5 s minimum wait, instead of A's punctuation-based rule.</li>
+    <li><b>No cached audio.</b> Every line, including "Yes? Go ahead." and "Awesome.", goes through text to speech.</li>
+    <li><b>Slides by RPC.</b> The agent calls <code>deck.show</code> and <code>deck.reveal</code> in the page when the first audio frame goes out. This needed LiveKit server 1.13 (1.7.2 had no RPC).</li>
+    <li><b>Latency timestamp</b> comes from LiveKit's backdated <code>speech_timestamp</code>. The event time lags by the silence detector's hangover and made the first numbers about 1 s too good.</li>
+  </ul>
+</section>
+
+<section id="diff">
+  <h2>A and B side by side</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Concern</th><th>A: browser</th><th>B: LiveKit agent</th></tr></thead>
+    <tbody>
+      <tr><td>Where the tutor runs</td><td>in the student's tab</td><td>in a Python process on the server</td></tr>
+      <tr><td>Audio transport</td><td>WebSockets straight to Deepgram, raw 16 kHz audio (about 256 kbps up)</td><td>WebRTC (Opus audio) through the LiveKit server</td></tr>
+      <tr><td>Echo cancellation</td><td>browser's canceller, optional loopback, text filter, word gate</td><td>WebRTC's canceller, text filter, word gate</td></tr>
+      <tr><td>End of turn</td><td>Deepgram endpointing (300 ms) + punctuation rule (+400 ms if none)</td><td>Silero VAD + turn-detector model + 0.5 s minimum</td></tr>
+      <tr><td>Fixed lines</td><td>pre-generated once, played from memory</td><td>synthesised every time</td></tr>
+      <tr><td>Gesture models</td><td>in the tab, GPU</td><td>on the agent, CPU, one worker thread</td></tr>
+      <tr><td>Video upload</td><td>none</td><td>320 × 240 at 15 fps</td></tr>
+      <tr><td>Slides</td><td>drawn directly</td><td>RPC from the agent</td></tr>
+      <tr><td>Processes to run</td><td>1 (Node server)</td><td>3 (LiveKit server, agent, token server)</td></tr>
+      <tr><td>Offline tests</td><td>46 (Node)</td><td>30 (pytest) + a scripted student that joins a real room</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="results">
+  <h2>Measured results</h2>
+  <p>One live session per approach, run by the same person on the same laptop (macOS 26.7, laptop speakers) on 1 December 2026. A's lesson ran 199 s with 11 timed responses; B's ran 298 s with 21. The sessions did not follow an identical script, so the samples per response type are small and uneven. Treat the differences as indications, not proof.</p>
+
+  <h3>Time from the student stopping to the tutor's first sound</h3>
+  <div class="chart-wrap" id="latwrap">
+    <div class="legend" aria-hidden="true"><span><i style="background:var(--serA)"></i>A: browser</span><span><i style="background:var(--serB)"></i>B: LiveKit</span></div>
+    <svg id="lat" viewBox="0 0 760 420" role="img" aria-label="Median response time by response type. A is faster on every type that plays a fixed line: yes or no by voice, go back, quiz answer, the nod reply and the hand-raise reply. B's median for LLM answers is lower, but its timestamp reads low by an estimated 0.4 to 0.6 seconds."></svg>
+    <div class="tip" id="tip" hidden></div>
+  </div>
+  <details><summary>Show the numbers as a table</summary>
+  <div class="tbl"><table>
+    <thead><tr><th>Response</th><th>A: browser</th><th>B: LiveKit</th></tr></thead>
+    <tbody id="lattable"></tbody></table></div>
+  </details>
+  <p>Medians. Hover a bar for the sample count and range. Gesture rows measure from the moment the gesture was recognised.</p>
+
+  <h3>Where the time goes in an LLM answer (medians)</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Stage</th><th>A (n=3)</th><th>B (n=5)</th></tr></thead>
+    <tbody>
+      <tr><td>end of speech to turn committed</td><td class="n">885 ms</td><td class="n">781 ms</td></tr>
+      <tr><td>turn committed to LLM first token</td><td class="n">933 ms</td><td class="n">865 ms</td></tr>
+      <tr><td>LLM first token to first sound</td><td class="n">388 ms</td><td class="n">342 ms</td></tr>
+      <tr><td><b>total</b></td><td class="n"><b>2,207 ms</b></td><td class="n"><b>1,883 ms</b></td></tr>
+    </tbody></table></div>
+  <div class="note"><strong>Read B's total with care.</strong> B's end-of-speech time comes from LiveKit's own estimate. In a separate run with a scripted student, where the true end of speech is known, that estimate read 0.4 to 0.6 s low. Corrected, B's LLM answers land at roughly 2.3 to 2.5 s, about the same as A. The LLM itself (0.87 to 0.93 s here, 0.71 s in a clean benchmark) is the largest single cost in both.</div>
+
+  <h3>Gesture recognition</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Measure</th><th>A: in the tab</th><th>B: on the agent</th></tr></thead>
+    <tbody>
+      <tr><td>hand raise: hand starts up to recognised</td><td class="n">534 ms median (269 to 541, n=3)</td><td class="n">508 ms median (346 to 670, n=2)</td></tr>
+      <tr><td>nod: head starts down to recognised</td><td class="n">1,141 ms (n=1)</td><td class="n">536 ms (n=1)</td></tr>
+      <tr><td>recognised to the tutor's reply: hand raise</td><td class="n">31 ms (cached)</td><td class="n">754 ms median, max 1,195 ms</td></tr>
+      <tr><td>recognised to the tutor's reply: nod</td><td class="n">32 ms (cached)</td><td class="n">329 ms</td></tr>
+      <tr><td>inference per frame (Face + Pose)</td><td class="n">42 ms (GPU, in the tab)</td><td class="n">25 ms (CPU, agent)</td></tr>
+      <tr><td>frames processed per second</td><td class="n">8 (cut from 12 by the CPU budget)</td><td class="n">7.5 of 15 arriving (a throttle bug, see below)</td></tr>
+      <tr><td>false nod fires</td><td class="n">0 in 199 s</td><td class="n">2 in 298 s</td></tr>
+      <tr><td>check-ins answered by a nod / not</td><td class="n">1 / 3</td><td class="n">1 / 6</td></tr>
+    </tbody></table></div>
+  <p>The hand-raise floor is about 0.4 to 0.5 s by design, because the hand must be held up. A nod is recognised on the way back up, so its delay mostly reflects how slowly the person nodded; one nod per session is not enough to compare the two.</p>
+
+  <h3>CPU and memory</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Process group</th><th>A: browser</th><th>B: LiveKit</th></tr></thead>
+    <tbody>
+      <tr><td>tutor tab (busiest Chrome renderer)</td><td class="n">not captured</td><td class="n">14% of one core, 236 MB peak</td></tr>
+      <tr><td>Chrome capture and encode (utility processes)</td><td class="n">not captured</td><td class="n">34%</td></tr>
+      <tr><td>Python agent (STT, VAD, turn model, TTS, MediaPipe)</td><td class="n">n/a</td><td class="n">34%, 1.5 GB peak</td></tr>
+      <tr><td>LiveKit server</td><td class="n">n/a</td><td class="n">3%</td></tr>
+      <tr><td><b>all tutor processes</b></td><td class="n"><b>not captured</b></td><td class="n"><b>90% of one core</b> (p95 99%), idle 4%</td></tr>
+      <tr><td>whole machine</td><td class="n">not captured</td><td class="n">23.5% of all cores</td></tr>
+    </tbody></table></div>
+  <div class="note"><strong>A's CPU is missing.</strong> The sampler stopped before A's session began (it ran for a fixed 270 s; the session started 337 s in). The runner now follows the lesson and stops a few seconds after it ends. From A's own logs, vision alone cost 42 ms per frame at 8 frames per second, about a third of one core inside the tab; a rerun will give the full picture.</div>
+
+  <h3>Service floor, measured separately (warm connections)</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Call</th><th>Median</th><th>Range</th></tr></thead>
+    <tbody>
+      <tr><td>LLM first token (Gemini 2.5 Flash-Lite via OpenRouter)</td><td class="n">711 ms</td><td class="n">623 to 813 ms</td></tr>
+      <tr><td>Deepgram TTS first audio over WebSocket</td><td class="n">286 ms</td><td class="n">280 to 405 ms</td></tr>
+      <tr><td>Deepgram TTS first byte over REST</td><td class="n">782 ms</td><td class="n">743 to 1,083 ms</td></tr>
+    </tbody></table></div>
+
+  <h3>Health of the run</h3>
+  <ul class="tight">
+    <li>No errors in A's server log, B's agent log or the LiveKit server log. B's agent log has 38 harmless MediaPipe "sparsity tensors" warnings at model load and one "no warmed process available" at job start.</li>
+    <li>No transcript was dropped as echo in either session, and every barge-in (A: 1, B: 7) was real speech.</li>
+    <li>No LLM timeouts or errors. A's 3 LLM calls cost $0.00016 in total.</li>
+  </ul>
+</section>
+
+<section id="findings">
+  <h2>What got better or worse in B</h2>
+  <div class="verdicts">
+    <div class="verdict"><span class="pill down">worse</span><p><b>Every fixed reply is slower.</b> A plays its 40 fixed lines from memory; B synthesises them. Hand-raise reply 31 ms to 754 ms, nod reply 32 ms to 329 ms, spoken yes/no 704 ms to 1,150 ms, quiz answer 990 ms to 1,245 ms, go back 846 ms to 992 ms.</p></div>
+    <div class="verdict"><span class="pill down">worse</span><p><b>More to run and more memory.</b> Three processes instead of one; the agent alone peaked at 1.5 GB with the VAD, turn model and MediaPipe loaded. The first session also waited for a fresh worker process.</p></div>
+    <div class="verdict"><span class="pill down">worse</span><p><b>More false nods (small sample).</b> 2 in 298 s against 0 in 199 s. Same detector and thresholds, so this is likely noise or camera differences (lower resolution video); it needs a longer run.</p></div>
+    <div class="verdict"><span class="pill up">better</span><p><b>Vision is cheaper and off the student's machine.</b> 25 ms per frame on the agent against 42 ms in the tab, and the tutor tab itself used only 14% of a core. On a weak laptop this is B's strongest argument, because A's gesture detection competes with everything else in the tab.</p></div>
+    <div class="verdict"><span class="pill same">same</span><p><b>LLM answers.</b> Medians 2.2 s (A) and 1.9 s (B), but B's timestamp reads 0.4 to 0.6 s low, so the honest estimate is about the same. The LLM is the biggest cost in both.</p></div>
+    <div class="verdict"><span class="pill same">same</span><p><b>Echo.</b> Neither session dropped an echo transcript or interrupted itself. B has WebRTC's canceller built in; A was not tested here without it, so no difference was observed yet.</p></div>
+    <div class="verdict"><span class="pill same">same</span><p><b>Hand-raise recognition.</b> About half a second in both, set by the hold-time rule rather than by where the model runs.</p></div>
+  </div>
+
+  <h3>Problems the sessions exposed</h3>
+  <ul class="tight">
+    <li><b>Both approaches: "go back to the first slide" goes back only one slide.</b> In B's session the student asked from slide 3 and had to repeat the request.</li>
+    <li><b>Both approaches: "the last slide" is ambiguous.</b> The student meant "the slide I was just on"; the tutor read it as "the previous slide" and, on slide 1, answered "We're already on the first slide" three times.</li>
+    <li><b>B: vision processed only half the frames.</b> The camera sends 15 fps; the throttle (aim for 12, skip anything earlier than 83 ms) keeps every second frame, so 7.5 fps.</li>
+    <li><b>A: "say that again" never appears in the log.</b> One turn was transcribed as "Okay. Yeah. We can we can" and went to the LLM instead; worth a check against the recording.</li>
+  </ul>
+</section>
+
+<section id="next">
+  <h2>Next steps</h2>
+  <ul class="tight">
+    <li>Rerun A once with the fixed sampler to complete the CPU comparison.</li>
+    <li>Pre-generate B's fixed lines and play them with <code>session.say(audio=…)</code>; that should remove most of B's "worse" row.</li>
+    <li>Fix the vision throttle in B (schedule by due time, not by gap) and re-measure the frame rate.</li>
+    <li>Teach "go back" a target ("first slide", "slide 2") and treat "last slide" after a go-back as "return to where I was".</li>
+    <li>Run both under a 4× CPU slowdown to test the weak-laptop case, and repeat the echo test on other laptops and external speakers.</li>
+  </ul>
+</section>
+</main>
+</div>
+</div>
+
+<script>
+// Median response time, A vs B, from the two live sessions (metrics/final/A.jsonl, metrics/final/C.jsonl).
+const ROWS = [
+  { cat: "LLM answer (doubt)", a: { m: 2207, n: 3, min: 2061, max: 2679 }, b: { m: 1883, n: 5, min: 1830, max: 2696 }, note: "B's timestamp reads 0.4 to 0.6 s low" },
+  { cat: "go back", a: { m: 846, n: 1, min: 846, max: 846 }, b: { m: 992, n: 6, min: 899, max: 1748 } },
+  { cat: "quiz answer", a: { m: 990, n: 1, min: 990, max: 990 }, b: { m: 1245, n: 1, min: 1245, max: 1245 } },
+  { cat: "yes / no by voice", a: { m: 704, n: 2, min: 668, max: 739 }, b: { m: 1150, n: 6, min: 913, max: 2145 } },
+  { cat: "hand-raise reply", a: { m: 31, n: 3, min: 31, max: 31 }, b: { m: 754, n: 2, min: 313, max: 1195 } },
+  { cat: "nod reply", a: { m: 32, n: 1, min: 32, max: 32 }, b: { m: 329, n: 1, min: 329, max: 329 } },
+];
+(function () {
+  const svg = document.getElementById("lat"), tip = document.getElementById("tip"), wrap = document.getElementById("latwrap");
+  const NS = "http://www.w3.org/2000/svg", L = 170, R = 730, top = 16, rowH = 62, barH = 18, gap = 2, max = 2800;
+  const x = (v) => L + (v / max) * (R - L);
+  const el = (n, a, parent = svg) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); parent.appendChild(e); return e; };
+  const H = top + ROWS.length * rowH + 30; svg.setAttribute("viewBox", `0 0 760 ${H}`);
+  for (let v = 0; v <= max; v += 500) {
+    el("line", { x1: x(v), x2: x(v), y1: top - 6, y2: H - 28, class: "gridl" });
+    el("text", { x: x(v), y: H - 10, class: "tick", "text-anchor": "middle" }).textContent = v === 0 ? "0" : `${(v / 1000).toFixed(1)} s`;
+  }
+  // a bar with a 4px rounded end on the data side and a square end on the baseline
+  const bar = (y, v, cls) => { const w = Math.max(3, x(v) - L), r = Math.min(4, w); return el("path", { class: cls, d: `M${L} ${y} H${L + w - r} Q${L + w} ${y} ${L + w} ${y + r} V${y + barH - r} Q${L + w} ${y + barH} ${L + w - r} ${y + barH} H${L} Z` }); };
+  const tbody = document.getElementById("lattable");
+  ROWS.forEach((row, i) => {
+    const y0 = top + i * rowH + 6;
+    el("text", { x: L - 12, y: y0 + barH + 4, class: "cat", "text-anchor": "end" }).textContent = row.cat;
+    [["a", "bar-a", "A: browser"], ["b", "bar-b", "B: LiveKit"]].forEach(([k, cls, label], j) => {
+      const d = row[k], y = y0 + j * (barH + gap);
+      const mark = bar(y, d.m, cls);
+      const hit = el("rect", { x: L, y: y - 2, width: Math.max(x(d.m) - L, 40), height: barH + 4, class: "hit", tabindex: 0, "aria-label": `${row.cat}, ${label}: median ${d.m} ms, n=${d.n}` });
+      const show = (ev) => {
+        svg.querySelectorAll(".bar-a,.bar-b").forEach((b) => b.classList.toggle("dim", b !== mark));
+        tip.innerHTML = `<b>${label}</b> · ${row.cat}<br>median ${d.m.toLocaleString()} ms · n=${d.n}<br>range ${d.min.toLocaleString()} to ${d.max.toLocaleString()} ms${row.note && k === "b" ? `<br>${row.note}` : ""}`;
+        tip.hidden = false;
+        const wr = wrap.getBoundingClientRect(), sr = svg.getBoundingClientRect(), s = sr.width / 760;
+        let left = (x(d.m) * s) + (sr.left - wr.left) + 12, topPx = (y * s) + (sr.top - wr.top) - 8;
+        if (left + 260 > wr.width) left = Math.max(8, wr.width - 268);
+        tip.style.left = `${left}px`; tip.style.top = `${topPx}px`;
+      };
+      const hide = () => { tip.hidden = true; svg.querySelectorAll(".dim").forEach((b) => b.classList.remove("dim")); };
+      hit.addEventListener("mouseenter", show); hit.addEventListener("focus", show); hit.addEventListener("mouseleave", hide); hit.addEventListener("blur", hide);
+    });
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td>${row.cat}</td><td class="n">${row.a.m.toLocaleString()} ms (n=${row.a.n})</td><td class="n">${row.b.m.toLocaleString()} ms (n=${row.b.n})${row.note ? ` · ${row.note}` : ""}</td>`;
+    tbody.appendChild(tr);
+  });
+})();
+</script>
