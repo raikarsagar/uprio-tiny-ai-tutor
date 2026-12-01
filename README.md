@@ -12,7 +12,7 @@ Two implementations share one deck (`web/deck`) and one lesson script (`web/deck
 |---|---|
 | Setup A (browser tutor) demo video | https://drive.google.com/file/d/16w_AlS3cmCa9pLgZR3pDKSp7R1rKHtCK/view?usp=sharing |
 | Setup B (LiveKit agent) demo video | https://drive.google.com/file/d/1k1YTJmOHyxRhj05CRMoEcK6GexYtXZwv/view?usp=sharing |
-| Explainer page: overall approach, modules, Setup A and B architecture diagrams, measured comparison | https://claude.ai/artifact/XS1LKtcFBfU6XB6X6J1zxZ?sk=SsIBqxYICB9sfm5LW-Nq5w (offline copies: [`docs/explainer.html`](docs/explainer.html), [`docs/explainer.pdf`](docs/explainer.pdf)) |
+| Explainer page: overall approach, modules, Setup A and B architecture diagrams, measured comparison | [`docs/explainer.html`](docs/explainer.html) (open in a browser) or [`docs/explainer.pdf`](docs/explainer.pdf) |
 
 ## Documents in this repo
 | File | What it contains |
@@ -20,7 +20,7 @@ Two implementations share one deck (`web/deck`) and one lesson script (`web/deck
 | `README.md` | this file: how to set up, run and test both setups, and the diagnostics commands |
 | `CLAUDE.md` | guide to the implementation: the shared controller design, what every module and shared file does in each setup, and the rules for changing them |
 | `NOTES.md` | the write-up: tech stack and Deepgram/LiveKit configuration per setup, challenges, latency (median, method, breakdown), cost for 10 minutes, how nods are detected and false fires, path to production for 1,000 students, bandwidth, desktop packaging, next improvements, time spent, and future directions (guardrails and proctoring, personalised learning) |
-| `docs/explainer.html`, `docs/explainer.pdf` | copies of the explainer page: the shared design, state machine, gesture recognition, Setup A and B architecture diagrams and the measured comparison (open the HTML in a browser; the PDF is the same page printed) |
+| `docs/explainer.html`, `docs/explainer.pdf` | the explainer page: the shared design, state machine, gesture recognition, Setup A and B architecture diagrams and the measured comparison (the PDF is the same page printed) |
 | `metrics/comparison.md` | generated report comparing A and B: response times, breakdown, gesture speed, CPU and memory, service floor, log health, the identical scripted student, the echo test |
 | `plan/00-overview.md` | the original plan: problem analysis, the shared design (lesson, controller, intents, echo filter, gestures, metrics) and decisions common to both setups |
 | `plan/01-setup-a-browser.md` | step-by-step build plan for Setup A, the browser tutor |
